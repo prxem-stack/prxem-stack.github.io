@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T20:38:54.176395+00:00",
+  "checkedAt": "2026-11-30T08:36:32.216445+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "2c1e88314374f92f89654bbf72315518dd1787b88a6230331771417b2ce82db7"
+          "sha256": "eef1af46782fc295a0c229857a3ab8476c4b2fb5492da9b32b986e68fe443cc3"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "2c1e88314374f92f89654bbf72315518dd1787b88a6230331771417b2ce82db7"
+          "sha256": "eef1af46782fc295a0c229857a3ab8476c4b2fb5492da9b32b986e68fe443cc3"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "2c1e88314374f92f89654bbf72315518dd1787b88a6230331771417b2ce82db7"
+          "sha256": "eef1af46782fc295a0c229857a3ab8476c4b2fb5492da9b32b986e68fe443cc3"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "2c1e88314374f92f89654bbf72315518dd1787b88a6230331771417b2ce82db7"
+          "sha256": "eef1af46782fc295a0c229857a3ab8476c4b2fb5492da9b32b986e68fe443cc3"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "2c1e88314374f92f89654bbf72315518dd1787b88a6230331771417b2ce82db7"
+          "sha256": "eef1af46782fc295a0c229857a3ab8476c4b2fb5492da9b32b986e68fe443cc3"
         }
       }
     },
@@ -302,7 +302,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "ded09ec5e82ae005e61ddc73f950150fb7f780f2eee04533c906f266020feabe"
+          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
         }
       }
     },
@@ -317,7 +317,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "ded09ec5e82ae005e61ddc73f950150fb7f780f2eee04533c906f266020feabe"
+          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
         }
       }
     },
@@ -332,7 +332,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "ded09ec5e82ae005e61ddc73f950150fb7f780f2eee04533c906f266020feabe"
+          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
         }
       }
     },
