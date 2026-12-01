@@ -1,34 +1,34 @@
 {
-  "checkedAt": "2026-11-30T23:41:40Z",
+  "checkedAt": "2026-12-01T12:13:28Z",
   "sources": {
     "bea": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 53
     },
     "fed": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
-      "records": 30
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "records": 8
     },
     "ecb": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 263
     },
     "ons": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
-      "records": 32
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "records": 34
     },
     "bls": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 9,
       "delivery": "FRED fallback",
       "coverage": [
@@ -44,10 +44,10 @@
     },
     "fed-news": {
       "status": "ok",
-      "checkedAt": "2026-11-30T23:41:40Z",
-      "lastSuccessAt": "2026-11-30T23:41:40Z",
+      "checkedAt": "2026-12-01T12:13:28Z",
+      "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 20
     }
   },
-  "futureEvents": 119
+  "futureEvents": 120
 }
