@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01T02:26:21.043124+00:00",
+  "checkedAt": "2026-12-02T02:53:00.865320+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "1205ec8a0f9a7490c7d1fbaeb365a66488d24b8ae7767f0315e0a359d20266b3"
+          "sha256": "6324277f3a02a075de0e507165cf2a7def5202ad23387cdaab798f24ce2302ce"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "1205ec8a0f9a7490c7d1fbaeb365a66488d24b8ae7767f0315e0a359d20266b3"
+          "sha256": "6324277f3a02a075de0e507165cf2a7def5202ad23387cdaab798f24ce2302ce"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "1205ec8a0f9a7490c7d1fbaeb365a66488d24b8ae7767f0315e0a359d20266b3"
+          "sha256": "6324277f3a02a075de0e507165cf2a7def5202ad23387cdaab798f24ce2302ce"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "8ae22cc21c2786b777d5d53691e089e9570c2947ab94db19a697eb7d4f1f65bd"
+          "sha256": "8e6591a2d7bca9351928d8c949c28acc34061fefba9fc1d5bd68159e2d4a66f1"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "8ae22cc21c2786b777d5d53691e089e9570c2947ab94db19a697eb7d4f1f65bd"
+          "sha256": "8e6591a2d7bca9351928d8c949c28acc34061fefba9fc1d5bd68159e2d4a66f1"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "8ae22cc21c2786b777d5d53691e089e9570c2947ab94db19a697eb7d4f1f65bd"
+          "sha256": "8e6591a2d7bca9351928d8c949c28acc34061fefba9fc1d5bd68159e2d4a66f1"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "8ae22cc21c2786b777d5d53691e089e9570c2947ab94db19a697eb7d4f1f65bd"
+          "sha256": "8e6591a2d7bca9351928d8c949c28acc34061fefba9fc1d5bd68159e2d4a66f1"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "8ae22cc21c2786b777d5d53691e089e9570c2947ab94db19a697eb7d4f1f65bd"
+          "sha256": "8e6591a2d7bca9351928d8c949c28acc34061fefba9fc1d5bd68159e2d4a66f1"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
+          "sha256": "e02969225323b8bf2cffcb2d238d749deed1a4d25d139d436b2c3dda37f3898b"
         }
       }
     },
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "1c6ed82e998e09d7ac2069081e69970cbe00b2739816d8a5c192b698f0e223ca"
+          "sha256": "88d6434b9ce5adb32180d35d7fb349ebcba79a93c126dd1d72378f36f992830c"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
+          "sha256": "e02969225323b8bf2cffcb2d238d749deed1a4d25d139d436b2c3dda37f3898b"
         }
       }
     },
@@ -601,7 +601,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
@@ -612,7 +612,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
@@ -623,7 +623,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
@@ -634,7 +634,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
@@ -645,7 +645,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
@@ -656,7 +656,7 @@
       "evidence": {
         "https://help.alphacapitalgroup.uk/en/articles/15888623-what-is-the-max-risk-rule-and-how-does-it-work": {
           "status": "fetched",
-          "sha256": "a30e5d01eee3caf70b2870cb4357fcd386c534c8b2916f8a6bec44b9aa91294e"
+          "sha256": "319f02d6358a4cdde58ee377ded7c859d3e1f0ab875894aab569d4f046b2a1ce"
         }
       }
     },
