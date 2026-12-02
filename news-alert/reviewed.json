@@ -1,70 +1,48 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-01T12:13:28Z",
-  "checkedAt": "2026-12-01T12:13:28Z",
+  "publishedAt": "2026-12-02T10:52:25Z",
+  "checkedAt": "2026-12-02T10:52:25Z",
   "coverage": "Partial official-source coverage: US BEA, Federal Reserve, selected BLS releases via BLS or FRED, ECB statistics, and selected ONS UK releases. Other calendars are not yet covered. Impact is an app classification.",
   "sourceHealth": {
     "bea": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 53
     },
     "fed": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 8
     },
     "ecb": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 263
     },
     "ons": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
-      "records": 34
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
+      "records": 36
     },
     "bls": {
-      "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
+      "status": "error",
+      "checkedAt": "2026-12-02T10:52:25Z",
       "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 9,
-      "delivery": "FRED fallback",
-      "coverage": [
-        "Consumer Price Index",
-        "Employment Situation",
-        "Job Openings and Labor Turnover Survey",
-        "Producer Price Index",
-        "Productivity and Costs",
-        "U.S. Import and Export Price Indexes",
-        "State Employment and Unemployment",
-        "Metropolitan Area Employment and Unemployment"
-      ]
+      "error": "BLS primary: HTTP Error 403: Forbidden; FRED fallback: FRED 192: schedule table missing"
     },
     "fed-news": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 20
     }
   },
   "events": [
-    {
-      "id": "ecb-d2ac4fe924fef9390788",
-      "title": "Distributional Wealth Accounts (DWA) (Dataset: DWA)",
-      "date": "2026-11-25T10:00:00Z",
-      "country": "EUR",
-      "impact": "medium",
-      "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
-      "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
-      "provider": "ecb",
-      "verification": "automatically parsed from official schedule"
-    },
     {
       "id": "ecb-5e758797ccd813b7720c",
       "title": "Euro area quarterly insurance corporations statistics (Dataset: ICB)",
@@ -73,7 +51,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -85,7 +63,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -97,7 +75,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -109,7 +87,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -121,7 +99,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -133,7 +111,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -159,7 +137,7 @@
       "impact": "medium",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -171,7 +149,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -183,7 +161,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -209,7 +187,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -235,7 +213,7 @@
       "impact": "medium",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -247,7 +225,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -273,7 +251,7 @@
       "impact": "high",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -285,7 +263,7 @@
       "impact": "high",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -297,7 +275,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -309,7 +287,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -321,7 +299,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -347,7 +325,7 @@
       "impact": "medium",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -359,7 +337,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofservicesukoctober2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -371,7 +349,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -383,7 +361,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofproductionukoctober2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -395,7 +373,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uktradeoctober2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -407,7 +385,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -419,7 +397,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -431,7 +409,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uklabourmarketdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -443,7 +421,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -469,7 +447,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/producerpriceinflationuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -481,7 +459,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/consumerpriceinflationuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -493,7 +471,7 @@
       "impact": "medium",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -505,7 +483,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -517,7 +495,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -543,7 +521,7 @@
       "impact": "medium",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -555,7 +533,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -567,7 +545,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -579,7 +557,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -605,7 +583,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/publicsectorfinancesuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -617,7 +595,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpquarterlynationalaccountsukjulytoseptember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -629,7 +607,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/businessinvestmentintheukjulytoseptember2026revisedresults",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -641,7 +619,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -653,7 +631,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -665,7 +643,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -677,7 +655,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -703,7 +681,7 @@
       "impact": "high",
       "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "fed",
       "verification": "automatically parsed from official schedule"
     },
@@ -715,7 +693,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -727,7 +705,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -739,7 +717,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -751,7 +729,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -763,7 +741,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -775,7 +753,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -787,7 +765,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -799,7 +777,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -811,7 +789,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -823,7 +801,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofservicesuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -835,7 +813,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uktradenovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -847,7 +825,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpmonthlyestimateuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -859,7 +837,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofproductionuknovember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -871,7 +849,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -883,7 +861,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -895,7 +873,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uklabourmarketjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -907,7 +885,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -919,7 +897,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -931,7 +909,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -943,7 +921,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/consumerpriceinflationukdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -955,7 +933,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/producerpriceinflationukdecember2026includingservicesoctobertodecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -967,7 +945,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/retailsalesgreatbritaindecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -979,7 +957,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/publicsectorfinancesukdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -991,7 +969,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uktradequarterlygoodsandservicesjulytoseptember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1003,7 +981,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1015,7 +993,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1027,7 +1005,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1039,7 +1017,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1051,7 +1029,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1063,7 +1041,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1075,7 +1053,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1087,7 +1065,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1099,7 +1077,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1111,7 +1089,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1123,7 +1101,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1135,7 +1113,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1147,7 +1125,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1159,7 +1137,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1171,7 +1149,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1183,7 +1161,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofproductionukdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1195,7 +1173,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uktradedecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1207,7 +1185,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpfirstquarterlyestimateukoctobertodecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1219,7 +1197,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/indexofservicesukdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1231,7 +1209,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukdecember2026",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1243,7 +1221,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1255,7 +1233,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/businessinvestmentintheukoctobertodecember2026provisionalresults",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1267,7 +1245,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1279,7 +1257,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uklabourmarketfebruary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1291,7 +1269,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/consumerpriceinflationukjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1303,7 +1281,7 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/producerpriceinflationukjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1315,7 +1293,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1327,7 +1305,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1339,7 +1317,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1351,7 +1329,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/publicsectorfinancesukjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1363,7 +1341,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/retailsalesgreatbritainjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1375,7 +1353,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1387,7 +1365,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1399,7 +1377,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1411,7 +1389,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1423,7 +1401,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1435,7 +1413,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1447,7 +1425,7 @@
       "impact": "high",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1459,7 +1437,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1471,7 +1449,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1483,7 +1461,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1495,7 +1473,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1507,7 +1485,7 @@
       "impact": "high",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1519,7 +1497,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1531,7 +1509,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1543,7 +1521,7 @@
       "impact": "medium",
       "source": "https://www.bea.gov/news/schedule/next-year",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "bea",
       "verification": "automatically parsed from official schedule"
     },
@@ -1555,7 +1533,7 @@
       "impact": "medium",
       "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ecb",
       "verification": "automatically parsed from official schedule"
     },
@@ -1567,7 +1545,7 @@
       "impact": "medium",
       "source": "https://www.ons.gov.uk/releases/uktradejanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     },
@@ -1579,17 +1557,77 @@
       "impact": "high",
       "source": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukjanuary2027",
       "status": "published",
-      "reviewedAt": "2026-12-01T12:13:28Z",
+      "reviewedAt": "2026-12-02T10:52:25Z",
+      "provider": "ons",
+      "verification": "automatically parsed from official schedule"
+    },
+    {
+      "id": "ecb-7a923f2a29018213810d",
+      "title": "Securities issues statistics (Dataset: CSEC)",
+      "date": "2027-03-12T09:00:00Z",
+      "country": "EUR",
+      "impact": "medium",
+      "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
+      "status": "published",
+      "reviewedAt": "2026-12-02T10:52:25Z",
+      "provider": "ecb",
+      "verification": "automatically parsed from official schedule"
+    },
+    {
+      "id": "ecb-87d58547b35d61b5c632",
+      "title": "Euro area quarterly pension funds statistics (statistical release) (Dataset: PFBR)",
+      "date": "2027-03-12T09:00:00Z",
+      "country": "EUR",
+      "impact": "medium",
+      "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
+      "status": "published",
+      "reviewedAt": "2026-12-02T10:52:25Z",
+      "provider": "ecb",
+      "verification": "automatically parsed from official schedule"
+    },
+    {
+      "id": "ecb-984a32ee3a61b98522f4",
+      "title": "Quarterly payments statistics (all related datasets) (Dataset: PAY)",
+      "date": "2027-03-12T09:00:00Z",
+      "country": "EUR",
+      "impact": "medium",
+      "source": "https://www.ecb.europa.eu/press/calendars/statscal/html/index.en.html",
+      "status": "published",
+      "reviewedAt": "2026-12-02T10:52:25Z",
+      "provider": "ecb",
+      "verification": "automatically parsed from official schedule"
+    },
+    {
+      "id": "ons-88aef5fd00eb30cec705",
+      "title": "Consumer price inflation, updating weights: 2027",
+      "date": "2027-03-12T09:30:00Z",
+      "country": "GBP",
+      "impact": "high",
+      "source": "https://www.ons.gov.uk/releases/consumerpriceinflationupdatingweights2027",
+      "status": "published",
+      "reviewedAt": "2026-12-02T10:52:25Z",
+      "provider": "ons",
+      "verification": "automatically parsed from official schedule"
+    },
+    {
+      "id": "ons-ba42e1b1030141b9d682",
+      "title": "Consumer price inflation basket of goods and services: 2027",
+      "date": "2027-03-12T09:30:00Z",
+      "country": "GBP",
+      "impact": "high",
+      "source": "https://www.ons.gov.uk/releases/consumerpriceinflationbasketofgoodsandservices2027",
+      "status": "published",
+      "reviewedAt": "2026-12-02T10:52:25Z",
       "provider": "ons",
       "verification": "automatically parsed from official schedule"
     }
   ],
   "headlines": [
     {
-      "id": "fed-news-ebcc18ee02d95aa3ed7f",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-      "publishedAt": "2026-11-25T20:00:00Z",
+      "id": "fed-news-bfb1b3e16a199eeed128",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "publishedAt": "2026-12-01T21:00:00Z",
       "status": "published",
       "provider": "fed-news"
     },
@@ -1597,6 +1635,14 @@
       "id": "fed-news-657383e9620afc1b422f",
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "publishedAt": "2026-11-25T20:00:00Z",
+      "status": "published",
+      "provider": "fed-news"
+    },
+    {
+      "id": "fed-news-ebcc18ee02d95aa3ed7f",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "publishedAt": "2026-11-25T20:00:00Z",
       "status": "published",
       "provider": "fed-news"
@@ -1734,14 +1780,6 @@
       "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
       "source": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
       "publishedAt": "2026-10-08T20:30:00Z",
-      "status": "published",
-      "provider": "fed-news"
-    },
-    {
-      "id": "fed-news-08dfdbdaa9ce20cc125a",
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "publishedAt": "2026-10-07T18:00:00Z",
       "status": "published",
       "provider": "fed-news"
     }

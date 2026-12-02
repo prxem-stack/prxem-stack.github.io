@@ -1,53 +1,43 @@
 {
-  "checkedAt": "2026-12-01T12:13:28Z",
+  "checkedAt": "2026-12-02T10:52:25Z",
   "sources": {
     "bea": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 53
     },
     "fed": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 8
     },
     "ecb": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 263
     },
     "ons": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
-      "records": 34
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
+      "records": 36
     },
     "bls": {
-      "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
+      "status": "error",
+      "checkedAt": "2026-12-02T10:52:25Z",
       "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 9,
-      "delivery": "FRED fallback",
-      "coverage": [
-        "Consumer Price Index",
-        "Employment Situation",
-        "Job Openings and Labor Turnover Survey",
-        "Producer Price Index",
-        "Productivity and Costs",
-        "U.S. Import and Export Price Indexes",
-        "State Employment and Unemployment",
-        "Metropolitan Area Employment and Unemployment"
-      ]
+      "error": "BLS primary: HTTP Error 403: Forbidden; FRED fallback: FRED 192: schedule table missing"
     },
     "fed-news": {
       "status": "ok",
-      "checkedAt": "2026-12-01T12:13:28Z",
-      "lastSuccessAt": "2026-12-01T12:13:28Z",
+      "checkedAt": "2026-12-02T10:52:25Z",
+      "lastSuccessAt": "2026-12-02T10:52:25Z",
       "records": 20
     }
   },
-  "futureEvents": 120
+  "futureEvents": 121
 }
