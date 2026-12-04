@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T07:40:57.212098+00:00",
+  "checkedAt": "2026-12-04T07:59:55.585888+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f42df4e3673a9cc90d83140c80b9ee4c6f90f3e3e823b8fdd6173163efb38b3c"
+          "sha256": "f79b0ea2306546fb706f63826321221393729a34b3c3ae2fef6237b0e70b2429"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f42df4e3673a9cc90d83140c80b9ee4c6f90f3e3e823b8fdd6173163efb38b3c"
+          "sha256": "f79b0ea2306546fb706f63826321221393729a34b3c3ae2fef6237b0e70b2429"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f42df4e3673a9cc90d83140c80b9ee4c6f90f3e3e823b8fdd6173163efb38b3c"
+          "sha256": "f79b0ea2306546fb706f63826321221393729a34b3c3ae2fef6237b0e70b2429"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f42df4e3673a9cc90d83140c80b9ee4c6f90f3e3e823b8fdd6173163efb38b3c"
+          "sha256": "f79b0ea2306546fb706f63826321221393729a34b3c3ae2fef6237b0e70b2429"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f42df4e3673a9cc90d83140c80b9ee4c6f90f3e3e823b8fdd6173163efb38b3c"
+          "sha256": "f79b0ea2306546fb706f63826321221393729a34b3c3ae2fef6237b0e70b2429"
         }
       }
     },
@@ -298,7 +298,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -313,7 +313,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -328,7 +328,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "24e17e6e472dc2df0d6e16c63366c25e306d2d47e4bf685154c524ddd71101c6"
+          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "24e17e6e472dc2df0d6e16c63366c25e306d2d47e4bf685154c524ddd71101c6"
+          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "2a1d465c31641dea357afa9bdf47bc369edea954dc3df9045c75e3f7a9dfbfc9"
+          "sha256": "0191bebe81b952b2017ba57ca1941a03427f8c0d382b53d4f0c7cbff0c196f1d"
         }
       }
     },
