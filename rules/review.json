@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T07:57:38.712100+00:00",
+  "checkedAt": "2026-12-05T20:38:13.882101+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "6f73ac4564cd35ef13c562477e2d1a424d4605691501f3096dc88a86860b0f22"
+          "sha256": "3599f2049aefeb3b639c98a54e947525a7b381306668d8a28f57bdfadec54048"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "6f73ac4564cd35ef13c562477e2d1a424d4605691501f3096dc88a86860b0f22"
+          "sha256": "3599f2049aefeb3b639c98a54e947525a7b381306668d8a28f57bdfadec54048"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "6f73ac4564cd35ef13c562477e2d1a424d4605691501f3096dc88a86860b0f22"
+          "sha256": "3599f2049aefeb3b639c98a54e947525a7b381306668d8a28f57bdfadec54048"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "6f73ac4564cd35ef13c562477e2d1a424d4605691501f3096dc88a86860b0f22"
+          "sha256": "3599f2049aefeb3b639c98a54e947525a7b381306668d8a28f57bdfadec54048"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "6f73ac4564cd35ef13c562477e2d1a424d4605691501f3096dc88a86860b0f22"
+          "sha256": "3599f2049aefeb3b639c98a54e947525a7b381306668d8a28f57bdfadec54048"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
+          "sha256": "3a37654e7e6b64375ae5c8095e782282017060bf8de11bbbb5092669e708910c"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "ccd1c6b0fa4c0e3578c2c5353536718fa8abb0dc05528ad26eb1ce9bb5703945"
+          "sha256": "3a37654e7e6b64375ae5c8095e782282017060bf8de11bbbb5092669e708910c"
         }
       }
     },
@@ -590,7 +590,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253939-stellar-lite-account": {
           "status": "fetched",
-          "sha256": "282348c894f88c4715575195cad1b1240d52ade7dc5d8b3a7a30cd377a63de7b"
+          "sha256": "f0e64a82341548afb314d259d0178e14ac4fef8adb46c1fe55eff0866284c473"
         }
       }
     },
