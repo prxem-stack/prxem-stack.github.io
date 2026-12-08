@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T08:27:31.226595+00:00",
+  "checkedAt": "2026-12-08T02:13:49.895280+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -21,7 +21,7 @@
       "evidence": {
         "https://ftmo.com/en/": {
           "status": "fetched",
-          "sha256": "4d8488529794cb4384799fac57e273d531838c193c1acb41acbcdd5e730b810a"
+          "sha256": "a40b6f7b5cb3fa6f91145a8a766b40c4dfb8306b892cf9d9fdb7aad393a170e2"
         }
       }
     },
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "fd8bbf3e14b89d8231d4d0ff52875b98f00fce7305744d7c3f87f3c8bc2ea7ca"
+          "sha256": "ef45821774ba20061db589e6bb14e9e1c9c65bcd437b297c89c5671a26c9e1c2"
         }
       }
     },
@@ -89,7 +89,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "2e90ebd6cabedca74fccbd1f5c9ff06a2a48758a230e5fcfc273b30bf0ea22be"
+          "sha256": "ed868891294abfbc3f65395ad5fdfd2eab2f7675966bd2a16c673c2425b38745"
         }
       }
     },
@@ -100,7 +100,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "2e90ebd6cabedca74fccbd1f5c9ff06a2a48758a230e5fcfc273b30bf0ea22be"
+          "sha256": "ed868891294abfbc3f65395ad5fdfd2eab2f7675966bd2a16c673c2425b38745"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "58590328bb06481c1ce8d71c9be34ed570c02ddf28ba9a7972fa7ff58b978b52"
+          "sha256": "e284817ae436e27f49615905b40f7e632202bd341872734d2a6fa29a48f10490"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "58590328bb06481c1ce8d71c9be34ed570c02ddf28ba9a7972fa7ff58b978b52"
+          "sha256": "e284817ae436e27f49615905b40f7e632202bd341872734d2a6fa29a48f10490"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "58590328bb06481c1ce8d71c9be34ed570c02ddf28ba9a7972fa7ff58b978b52"
+          "sha256": "e284817ae436e27f49615905b40f7e632202bd341872734d2a6fa29a48f10490"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "58590328bb06481c1ce8d71c9be34ed570c02ddf28ba9a7972fa7ff58b978b52"
+          "sha256": "e284817ae436e27f49615905b40f7e632202bd341872734d2a6fa29a48f10490"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "58590328bb06481c1ce8d71c9be34ed570c02ddf28ba9a7972fa7ff58b978b52"
+          "sha256": "e284817ae436e27f49615905b40f7e632202bd341872734d2a6fa29a48f10490"
         }
       }
     },
@@ -268,11 +268,11 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "fce7d21d03c2ad93ea3192c36b70369ac2ce3459e91130fea663e4817a0679e3"
+          "sha256": "71026adf6a6f25761e8227c715d7986bc0c77f04b541104f678ab3fec8e2d014"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
-          "sha256": "0adb549364c6cad692ae80f3ffc618232377c1dcfc310630a4f1a7f1e5c31884"
+          "sha256": "a9a737dd5e384a5e6ccf998d304c166696f02c74aaf710746044e1120506e5ed"
         }
       }
     },
@@ -283,11 +283,11 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "fce7d21d03c2ad93ea3192c36b70369ac2ce3459e91130fea663e4817a0679e3"
+          "sha256": "71026adf6a6f25761e8227c715d7986bc0c77f04b541104f678ab3fec8e2d014"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
-          "sha256": "0adb549364c6cad692ae80f3ffc618232377c1dcfc310630a4f1a7f1e5c31884"
+          "sha256": "a9a737dd5e384a5e6ccf998d304c166696f02c74aaf710746044e1120506e5ed"
         }
       }
     },
@@ -391,7 +391,7 @@
         },
         "https://help.e8markets.com/en/articles/15274219-e8-pro": {
           "status": "fetched",
-          "sha256": "3fc903ae0c3a257c2eb8f692051e6a05ddf611f3c8e081b9655d37ee3e9865e8"
+          "sha256": "af3f37c72c3f6ca7f701f2504a9bbb24f14421e8d5c91695ec211c8635349898"
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
@@ -491,7 +491,7 @@
         },
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b0abd2b29572c1035f2d48347ad9e1d820c372355beadb30a495c6236f424393"
+          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
         }
       }
     },
@@ -502,7 +502,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b0abd2b29572c1035f2d48347ad9e1d820c372355beadb30a495c6236f424393"
+          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
         }
       }
     },
@@ -513,7 +513,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b0abd2b29572c1035f2d48347ad9e1d820c372355beadb30a495c6236f424393"
+          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
         }
       }
     },
@@ -524,7 +524,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b0abd2b29572c1035f2d48347ad9e1d820c372355beadb30a495c6236f424393"
+          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
         }
       }
     },
@@ -535,7 +535,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b0abd2b29572c1035f2d48347ad9e1d820c372355beadb30a495c6236f424393"
+          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "0191bebe81b952b2017ba57ca1941a03427f8c0d382b53d4f0c7cbff0c196f1d"
+          "sha256": "2a90a23f2c8ee367702bb2eed8c2a172bb83a4c2b116eeaa0e6f6ae0f021ff3a"
         }
       }
     },
