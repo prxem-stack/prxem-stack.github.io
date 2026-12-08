@@ -205,6 +205,11 @@
       "at": "2026-11-25T20:12:30.754926+00:00",
       "title": "1 economic news update",
       "providerId": "projects/prop-firm-news-alert/messages/1849496701443888758"
+    },
+    "auto-379c68709d7979a8e55e28f0": {
+      "state": "sending",
+      "at": "2026-12-08T03:11:34.257976+00:00",
+      "title": "1 economic news update"
     }
   }
 }
