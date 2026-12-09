@@ -209,6 +209,11 @@
       "at": "2026-12-08T03:11:34.257976+00:00",
       "title": "1 economic news update",
       "providerId": "projects/prop-firm-news-alert/messages/-7620278268800659399"
+    },
+    "auto-32de656eb024aae0e101e915": {
+      "state": "sending",
+      "at": "2026-12-09T00:58:39.860613+00:00",
+      "title": "1 economic news update"
     }
   }
 }
