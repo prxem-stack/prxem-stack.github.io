@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T03:15:56.295681+00:00",
+  "checkedAt": "2026-12-10T22:58:53.348421+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -89,7 +89,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "ed868891294abfbc3f65395ad5fdfd2eab2f7675966bd2a16c673c2425b38745"
+          "sha256": "55d924d62b11855946fade6b93a1b1d49af80780c7e736901158e8c02b26c0d0"
         }
       }
     },
@@ -100,7 +100,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "ed868891294abfbc3f65395ad5fdfd2eab2f7675966bd2a16c673c2425b38745"
+          "sha256": "55d924d62b11855946fade6b93a1b1d49af80780c7e736901158e8c02b26c0d0"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
+          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
+          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
+          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
+          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
+          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
         }
       }
     },
@@ -302,7 +302,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
+          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
         }
       }
     },
@@ -317,7 +317,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
+          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
         }
       }
     },
@@ -332,7 +332,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "6035425673bb8e22f8fede67fcf18e8ed02930cd0daab6837a8fc1402ca915ce"
+          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "8aebb11c27f3646970154dcf368eeaed62b9838e71cf7fe0def2c357c9272c9c"
+          "sha256": "e077a757231347a44474df806b12f39299c7fbd17c5fefc56a7297fa2d5c91df"
         }
       }
     },
@@ -354,7 +354,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "1a94cbdb210f52b088c7c0358893ad4886752ebea239225289210bd6524a81b4"
+          "sha256": "59d02864bdda3874b97d73a46d20a425532daad6420fbef0db5d6a4beb213b47"
         }
       }
     },
@@ -365,7 +365,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "1a94cbdb210f52b088c7c0358893ad4886752ebea239225289210bd6524a81b4"
+          "sha256": "59d02864bdda3874b97d73a46d20a425532daad6420fbef0db5d6a4beb213b47"
         }
       }
     },
@@ -376,7 +376,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "5911d0efa98d88c5f14f72e896dfd2a67221840a5b431c66df9aab60ee66f7b0"
+          "sha256": "319f9a335b905724c808df605c4cb4e0dfdcfc10910e8ebc137a4d9a7682a805"
         }
       }
     },
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "66c6344072e6c1ad12212ef40b7df7286cbee791a8b720fc2f8697b38830b801"
+          "sha256": "3d7c7803f64269c52e1595ff347aa8ec2721382d86ccccf877c3a3ec1888d182"
         }
       }
     },
@@ -483,15 +483,15 @@
       "evidence": {
         "https://maventrading.com/faqs": {
           "status": "fetched",
-          "sha256": "6a457c9ad3e23724309fb25bd9184eb25bfa198f77738775062d2378cb37257c"
+          "sha256": "a7df668de123c509558ec2750cbd9c39f0d653203b35e8c8c55ff0d5510733a6"
         },
         "https://maventrading.com/terms-and-conditions": {
           "status": "fetched",
-          "sha256": "9feffb7be182bd852f3b3cf2e07ff76019017b7c0a317c54d14c134eccf22ffa"
+          "sha256": "ebb16a997d4f136c3f7d1f88c65ec0a202eed562fa9700e85c48b44e01150564"
         },
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
+          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
         }
       }
     },
@@ -502,7 +502,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
+          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
         }
       }
     },
@@ -513,7 +513,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
+          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
         }
       }
     },
@@ -524,7 +524,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
+          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
         }
       }
     },
@@ -535,7 +535,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "b948b0577a4e93e31a3e226ac21792082d5d8e1b98a8a763e2b85a656bdb8c6f"
+          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
         }
       }
     },
@@ -568,7 +568,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "2408b2a49c2be5574be644a407b064ce1c5ddd61d5f955420bdba9ccc712dea1"
+          "sha256": "8fdf99426c2d8ab27dadf0a78fc06c46d1680abba2c3344e175b78e972d4ff73"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "8aebb11c27f3646970154dcf368eeaed62b9838e71cf7fe0def2c357c9272c9c"
+          "sha256": "e077a757231347a44474df806b12f39299c7fbd17c5fefc56a7297fa2d5c91df"
         }
       }
     },
