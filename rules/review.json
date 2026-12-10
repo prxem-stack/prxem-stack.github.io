@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T11:36:34.036260+00:00",
+  "checkedAt": "2026-12-10T03:15:56.295681+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "ef45821774ba20061db589e6bb14e9e1c9c65bcd437b297c89c5671a26c9e1c2"
+          "sha256": "1d2284ed0968ba1f51a6f98b22b19ebce042e045e60ef066e248cf1dd6e3554f"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c190cacce4181546cbc249aff6c1ae0542aecf817348120e4b5620988a6def65"
+          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c190cacce4181546cbc249aff6c1ae0542aecf817348120e4b5620988a6def65"
+          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c190cacce4181546cbc249aff6c1ae0542aecf817348120e4b5620988a6def65"
+          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c190cacce4181546cbc249aff6c1ae0542aecf817348120e4b5620988a6def65"
+          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c190cacce4181546cbc249aff6c1ae0542aecf817348120e4b5620988a6def65"
+          "sha256": "b9bd573a99a9b78145d7c7b3d49033a09be2d920c6983fdc4f47117a106ac4f6"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "af14344e41d05eaf6bb3800b1d894a961b99d71c20b5ccf04e009958124bc1a6"
+          "sha256": "8aebb11c27f3646970154dcf368eeaed62b9838e71cf7fe0def2c357c9272c9c"
         }
       }
     },
@@ -391,11 +391,11 @@
         },
         "https://help.e8markets.com/en/articles/15274219-e8-pro": {
           "status": "fetched",
-          "sha256": "1de405a0eb90dfd62bb7bca3d3d663de03af76168eef4c07625853f4f0a63a27"
+          "sha256": "ed77168746bd0d8cae0aa6a2a0a105459b2f7c6592e68a7352c040ac684a4739"
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "3850a708eeb63278ac54051b614d983c1d408da6f4c9b6dcb6f71b85f31cb159"
+          "sha256": "66c6344072e6c1ad12212ef40b7df7286cbee791a8b720fc2f8697b38830b801"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "af14344e41d05eaf6bb3800b1d894a961b99d71c20b5ccf04e009958124bc1a6"
+          "sha256": "8aebb11c27f3646970154dcf368eeaed62b9838e71cf7fe0def2c357c9272c9c"
         }
       }
     },
