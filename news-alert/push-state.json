@@ -218,9 +218,10 @@
       "providerId": "projects/prop-firm-news-alert/messages/5220285202007376701"
     },
     "auto-20708d80be861dda9db722f3": {
-      "state": "sending",
+      "state": "accepted",
       "at": "2026-12-11T09:43:14.382906+00:00",
-      "title": "3 economic news updates"
+      "title": "3 economic news updates",
+      "providerId": "projects/prop-firm-news-alert/messages/3359942454658353412"
     }
   }
 }
