@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T22:58:53.348421+00:00",
+  "checkedAt": "2026-12-11T15:18:35.108337+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "1d2284ed0968ba1f51a6f98b22b19ebce042e045e60ef066e248cf1dd6e3554f"
+          "sha256": "bc8d7c79c5f8b7af4d222081256c82f62b3db97f04cbce7d012ff882699f1fbc"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
+          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
+          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
+          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
+          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "d68ef4e5f575c7aac21e2f1534cf774a4ac82f468a8fd5fb62c8fce689aff92d"
+          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
         }
       }
     },
@@ -268,7 +268,7 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "71026adf6a6f25761e8227c715d7986bc0c77f04b541104f678ab3fec8e2d014"
+          "sha256": "733046196af685da78321cfcb45e2a2f496d41e794cf0a97fb67bfff40a94eda"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
@@ -283,7 +283,7 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "71026adf6a6f25761e8227c715d7986bc0c77f04b541104f678ab3fec8e2d014"
+          "sha256": "733046196af685da78321cfcb45e2a2f496d41e794cf0a97fb67bfff40a94eda"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "e077a757231347a44474df806b12f39299c7fbd17c5fefc56a7297fa2d5c91df"
+          "sha256": "77181be564ed0520fd3495867f891d68ec54584ae0779fbb5de3b16586a95ce8"
         }
       }
     },
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "3d7c7803f64269c52e1595ff347aa8ec2721382d86ccccf877c3a3ec1888d182"
+          "sha256": "f1607281d1d59cc5e133b447bde64b8fde059e40375274512b3a5ad73733108d"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "e077a757231347a44474df806b12f39299c7fbd17c5fefc56a7297fa2d5c91df"
+          "sha256": "77181be564ed0520fd3495867f891d68ec54584ae0779fbb5de3b16586a95ce8"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "2a90a23f2c8ee367702bb2eed8c2a172bb83a4c2b116eeaa0e6f6ae0f021ff3a"
+          "sha256": "244739ecd049695f2d89a3c3d12a043e97355f9652b02320ce3c8f29ba154c62"
         }
       }
     },
