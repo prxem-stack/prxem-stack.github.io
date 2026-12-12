@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T16:19:39.446592+00:00",
-  "validUntil": "2026-12-13T16:19:39.446592+00:00",
+  "checkedAt": "2026-12-12T15:32:55.440264+00:00",
+  "validUntil": "2026-12-14T15:32:55.440264+00:00",
   "coverage": [
     {
       "id": "alphacapitalgroup",
       "name": "Alpha Capital Group",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 11,
       "errors": []
@@ -16,7 +16,7 @@
       "id": "apextraderfunding",
       "name": "Apex Trader Funding",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -30,7 +30,7 @@
       "id": "aquafunded",
       "name": "AquaFunded",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 400,
       "errors": []
@@ -39,7 +39,7 @@
       "id": "atmosfunded",
       "name": "Atmos Funded",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -53,7 +53,7 @@
       "id": "audacitycapital",
       "name": "Audacity Capital",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -67,7 +67,7 @@
       "id": "bemfunding",
       "name": "BEM Funding",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 400,
       "errors": []
@@ -76,7 +76,7 @@
       "id": "blueguardian",
       "name": "Blue Guardian",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 227,
       "errors": []
@@ -85,7 +85,7 @@
       "id": "blueberryfunded",
       "name": "Blueberry Funded",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -99,7 +99,7 @@
       "id": "brightfunded",
       "name": "BrightFunded",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -113,7 +113,7 @@
       "id": "citytradersimperium",
       "name": "City Traders Imperium",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 10,
       "errors": []
@@ -122,7 +122,7 @@
       "id": "cryptofundtrader",
       "name": "Crypto Fund Trader",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 7,
       "errors": []
@@ -131,7 +131,7 @@
       "id": "e8markets",
       "name": "E8 Markets",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 7,
       "errors": []
@@ -140,7 +140,7 @@
       "id": "earn2trade",
       "name": "Earn2Trade",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -154,7 +154,7 @@
       "id": "ftmo",
       "name": "FTMO",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 23,
       "errors": []
@@ -163,7 +163,7 @@
       "id": "finotivefunding",
       "name": "Finotive Funding",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 13,
       "errors": []
@@ -172,7 +172,7 @@
       "id": "fintokei",
       "name": "Fintokei",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 400,
       "errors": []
@@ -181,7 +181,7 @@
       "id": "fortraders",
       "name": "For Traders",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 400,
       "errors": []
@@ -190,7 +190,7 @@
       "id": "fundedtradingplus",
       "name": "Funded Trading Plus",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 2,
       "errors": [
@@ -208,7 +208,7 @@
       "id": "fundedelite",
       "name": "FundedElite",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 6,
       "errors": []
@@ -216,26 +216,27 @@
     {
       "id": "fundednext",
       "name": "FundedNext",
-      "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
-      "pagesChecked": 6,
+      "status": "partial",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
+      "pagesChecked": 5,
       "knownPages": 12,
-      "errors": []
+      "errors": [
+        {
+          "source": "https://fundednext.com/blog",
+          "error": "ValueError: Source exceeds size limit"
+        }
+      ]
     },
     {
       "id": "fundingpips",
       "name": "FundingPips",
       "status": "partial",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 34,
       "knownPages": 41,
       "errors": [
         {
           "source": "https://fundingpips.com/",
-          "error": "ValueError: robots.txt unavailable; source skipped"
-        },
-        {
-          "source": "https://fundingpips.com/legal/terms-and-conditions",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
@@ -253,23 +254,32 @@
         {
           "source": "https://help.fundingpips.com/hc/en-us/articles/49557904174865-EXP-001-Legacy",
           "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "https://help.fundingpips.com/hc/en-us/articles/51668688081297-5K-Pro-Giveaway",
+          "error": "HTTPError: HTTP Error 403: Forbidden"
         }
       ]
     },
     {
       "id": "goatfundedtrader",
       "name": "Goat Funded Trader",
-      "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
-      "pagesChecked": 6,
+      "status": "partial",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
+      "pagesChecked": 5,
       "knownPages": 400,
-      "errors": []
+      "errors": [
+        {
+          "source": "https://www.goatfundedtrader.com/blog/how-to-day-trade-without-25k",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        }
+      ]
     },
     {
       "id": "hantectrader",
       "name": "Hantec Trader",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -283,7 +293,7 @@
       "id": "holaprime",
       "name": "Hola Prime",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 214,
       "errors": [
@@ -292,23 +302,23 @@
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
-          "source": "https://www.holaprime.com/futures/trading-platforms/",
+          "source": "https://holaprime.com/1-hour-payouts/",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
-          "source": "https://www.holaprime.com/news-media/",
+          "source": "https://holaprime.com/ar/1-hour-payouts/",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
-          "source": "https://www.holaprime.com/payout-stories/",
+          "source": "https://holaprime.com/ar/blogs/",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
-          "source": "https://www.holaprime.com/payout-transparency-report/",
+          "source": "https://holaprime.com/ar/fastest-payout-prop-firm/",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
-          "source": "https://www.holaprime.com/rulebook/",
+          "source": "https://holaprime.com/ar/forex/faq/",
           "error": "ValueError: robots.txt unavailable; source skipped"
         }
       ]
@@ -317,7 +327,7 @@
       "id": "instantfunding",
       "name": "Instant Funding",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -331,7 +341,7 @@
       "id": "larkfunding",
       "name": "Lark Funding",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 14,
       "errors": []
@@ -340,10 +350,18 @@
       "id": "leelootrading",
       "name": "Leeloo Trading",
       "status": "partial",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 1,
       "knownPages": 8,
       "errors": [
+        {
+          "source": "https://leelootrading.com/le-trading-products",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
+        {
+          "source": "https://leelootrading.com/merchant-products",
+          "error": "HTTPError: HTTP Error 404: Not Found"
+        },
         {
           "source": "https://www.leelootrading.com/blog/here-s-the-leeloo-list-everyone-wants-to-be-on-",
           "error": "HTTPError: HTTP Error 404: Not Found"
@@ -355,14 +373,6 @@
         {
           "source": "https://www.leelootrading.com/blog/leeloo-day-traders-from-all-over-the-world",
           "error": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "source": "https://leelootrading.com/blog",
-          "error": "HTTPError: HTTP Error 404: Not Found"
-        },
-        {
-          "source": "https://leelootrading.com/blog/leeloo-about-us",
-          "error": "HTTPError: HTTP Error 404: Not Found"
         }
       ]
     },
@@ -370,7 +380,7 @@
       "id": "leveraged",
       "name": "Leveraged",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 5,
       "knownPages": 5,
       "errors": []
@@ -379,16 +389,12 @@
       "id": "lucidtrading",
       "name": "Lucid Trading",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 5,
       "errors": [
         {
           "source": "https://lucidtrading.com/",
-          "error": "ValueError: robots.txt unavailable; source skipped"
-        },
-        {
-          "source": "https://lucidtrading.com/product_brand-sitemap.xml",
           "error": "ValueError: robots.txt unavailable; source skipped"
         },
         {
@@ -402,6 +408,10 @@
         {
           "source": "https://lucidtrading.com/product-sitemap.xml",
           "error": "ValueError: robots.txt unavailable; source skipped"
+        },
+        {
+          "source": "https://lucidtrading.com/product_brand-sitemap.xml",
+          "error": "ValueError: robots.txt unavailable; source skipped"
         }
       ]
     },
@@ -409,7 +419,7 @@
       "id": "maventrading",
       "name": "Maven Trading",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 11,
       "errors": []
@@ -418,7 +428,7 @@
       "id": "monetafunded",
       "name": "Moneta Funded",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -432,16 +442,20 @@
       "id": "myfundedfutures",
       "name": "My Funded Futures",
       "status": "partial",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
-      "pagesChecked": 4,
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
+      "pagesChecked": 3,
       "knownPages": 60,
       "errors": [
         {
-          "source": "https://myfundedfutures.com/blog/myfundedfutures-mffu-vs-take-profit-trader-best-prop-firm",
+          "source": "https://myfundedfutures.com/blog/prop-firms-with-static-drawdown-ranked",
           "error": "ValueError: Source exceeds size limit"
         },
         {
-          "source": "https://myfundedfutures.com/blog/prop-firm-evaluation-process-the-ultimate-guide",
+          "source": "https://myfundedfutures.com/blog/prop-firms-with-tradovate-and-ninja-trader-futures-platform-features-and-benefits",
+          "error": "ValueError: Source exceeds size limit"
+        },
+        {
+          "source": "https://myfundedfutures.com/blog/propr-alternatives",
           "error": "ValueError: Source exceeds size limit"
         }
       ]
@@ -450,7 +464,7 @@
       "id": "oneuptrader",
       "name": "OneUp Trader",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 1,
       "knownPages": 1,
       "errors": []
@@ -459,7 +473,7 @@
       "id": "orionfunded",
       "name": "Orion Funded",
       "status": "partial",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 5,
       "knownPages": 7,
       "errors": [
@@ -473,7 +487,7 @@
       "id": "takeprofittrader",
       "name": "Take Profit Trader",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -487,7 +501,7 @@
       "id": "thetradingpit",
       "name": "The Trading Pit",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 3,
       "knownPages": 3,
       "errors": []
@@ -496,7 +510,7 @@
       "id": "the5ers",
       "name": "The5ers",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 45,
       "errors": []
@@ -505,7 +519,7 @@
       "id": "thinkcapital",
       "name": "ThinkCapital",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 9,
       "errors": []
@@ -514,7 +528,7 @@
       "id": "tickticktrader",
       "name": "TickTickTrader",
       "status": "unavailable",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 0,
       "knownPages": 1,
       "errors": [
@@ -528,7 +542,7 @@
       "id": "toponetrader",
       "name": "Top One Trader",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 85,
       "errors": []
@@ -537,7 +551,7 @@
       "id": "topstep",
       "name": "Topstep",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 181,
       "errors": []
@@ -546,7 +560,7 @@
       "id": "tradethepool",
       "name": "Trade The Pool",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 3,
       "knownPages": 3,
       "errors": []
@@ -555,7 +569,7 @@
       "id": "tradeday",
       "name": "TradeDay",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 3,
       "knownPages": 3,
       "errors": []
@@ -564,7 +578,7 @@
       "id": "tradeify",
       "name": "Tradeify",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 45,
       "errors": []
@@ -573,7 +587,7 @@
       "id": "uprofit",
       "name": "UProfit",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 4,
       "knownPages": 4,
       "errors": []
@@ -582,13 +596,513 @@
       "id": "wsfunded",
       "name": "WSFunded",
       "status": "ok",
-      "checkedAt": "2026-12-11T16:19:39.446592+00:00",
+      "checkedAt": "2026-12-12T15:32:55.440264+00:00",
       "pagesChecked": 6,
       "knownPages": 10,
       "errors": []
     }
   ],
   "updates": [
+    {
+      "id": "f2e30e4acacc97f7a0916920",
+      "firmId": "cryptofundtrader",
+      "firm": "Crypto Fund Trader",
+      "source": "https://cryptofundtrader.com/blog",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Blog - Crypto Fund Trader",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [
+        "Blog",
+        "The hidden cost of overtrading: how too many trades can hurt your performance",
+        "Why Passing a Prop Firm Challenge Requires a Different Approach Than Regular Trading"
+      ],
+      "removedHeadings": [],
+      "beforeHash": "9f32dadf5671f678c017286b74266fe14650d0f699947bada0ec62e6879b8077",
+      "afterHash": "6d2347abf61a9bd318787556fdf3f58b9df9cde33e840d07b2e32093208cbe47"
+    },
+    {
+      "id": "8c44d1fc4f2a00733317472d",
+      "firmId": "cryptofundtrader",
+      "firm": "Crypto Fund Trader",
+      "source": "https://cryptofundtrader.com/blog/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Blog - Crypto Fund Trader",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [
+        "Blog",
+        "The hidden cost of overtrading: how too many trades can hurt your performance",
+        "Why Passing a Prop Firm Challenge Requires a Different Approach Than Regular Trading"
+      ],
+      "removedHeadings": [],
+      "beforeHash": "bb3d1dd11d0367b08435a7d532e509bc51cc83fd4f4399d47e0dad06cd5e74ee",
+      "afterHash": "6d2347abf61a9bd318787556fdf3f58b9df9cde33e840d07b2e32093208cbe47"
+    },
+    {
+      "id": "0873e32aeac0f79d2ae45d4c",
+      "firmId": "maventrading",
+      "firm": "Maven Trading",
+      "source": "https://maventrading.com/challenges/1-step",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "1-Step Challenge | Get Funded in One Step Fast | Maven Trading",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "acdfc75a088cbaf51bebe6e9dfd95331ac22c0db93e3259dec4911216a32689d",
+      "afterHash": "920fbed632317e4fbf54b00701992a6bf936107a3618f06d2d49a750a3521ed6"
+    },
+    {
+      "id": "5c82c8d02704298854c556f9",
+      "firmId": "maventrading",
+      "firm": "Maven Trading",
+      "source": "https://maventrading.com/challenges/2-step",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "2-Step Challenge | No Time Limits | Get Funded with Maven Trading",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "7a93b9071ef197b011628ec822eb1b930c01940a122af1fe92c27124f156cfcc",
+      "afterHash": "d937a0a34c45ec455f3c02f10e74539819eab7ab9a55804e06ea6db6072fe7e4"
+    },
+    {
+      "id": "99f4c6bd20a1fce8fd3f7eaf",
+      "firmId": "ftmo",
+      "firm": "FTMO",
+      "source": "https://ftmo.com/en/faq/can-i-modify-my-platform-or-account-type/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Can I modify my platform or account type? | FTMO.com",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "d2fca08182f61746843df75c878cd09dfcb630bdd31489036c5aa326af19b1fa",
+      "afterHash": "ed20ac3a723d52ca75edf3c64554c8bce9902a3cdb5b361b950741c303714fad"
+    },
+    {
+      "id": "6a79a8ebd8330adbfbf62391",
+      "firmId": "ftmo",
+      "firm": "FTMO",
+      "source": "https://ftmo.com/en/faq/can-i-trade-news/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Can I trade news? | FTMO.com",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "eafcb3299a09f0f57a2382e9cab1496c0d4026b812cac58f317f3a6528acb9d0",
+      "afterHash": "6564b7bfd950abdaa6b17c336fb0bb8a7c5a35c8b0d404b1f87baac16192e290"
+    },
+    {
+      "id": "c9be6ec8537a01e52a0e8810",
+      "firmId": "ftmo",
+      "firm": "FTMO",
+      "source": "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "How do I withdraw my reward? | FTMO.com",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "4681ce8052911e9c7af907e30744d384cd216115e8df56f31ac5a6db11b50db4",
+      "afterHash": "4d165cedd252b6d4be207bd93bee6b77387bf2c22e08967f2ba374e4213547a2"
+    },
+    {
+      "id": "4343aed6bc2d7bb587baa8f7",
+      "firmId": "e8markets",
+      "firm": "E8 Markets",
+      "source": "https://e8markets.com/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "da3728ee3d8385f62c0192ee5de830d75d704d3ebe06cf25e09fe31bb5d3a53f",
+      "afterHash": "d65f98e128c69b8e9747f90042b64107fdd5294dd9e82b38e86eda5c63a00e1c"
+    },
+    {
+      "id": "52f818b428b7b7f4273aaf70",
+      "firmId": "e8markets",
+      "firm": "E8 Markets",
+      "source": "https://e8markets.com/e8-markets-discount-code",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Discount Codes & Promo Offers · E8Markets",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "9f7abcd203f61850bfc3375705bb5fe4ec2610ba0b13a0539af495027efef93c",
+      "afterHash": "362e866d6641ec799e61e824b3ea16daa499fc5a9052aaf2d497dcb0e43f7cf6"
+    },
+    {
+      "id": "5ddee1926c483ee410bf9caa",
+      "firmId": "the5ers",
+      "firm": "The5ers",
+      "source": "https://the5ers.com/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "The5ers: Forex Prop Firm Trusted Since 2016",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "418d821779d77f542464f4f59379c4d447ff3ca3752dd0e6caf235548d0254b3",
+      "afterHash": "fca85b0438939be06b8007914529c477e799136478d929c78e509e7bb72a74ad"
+    },
+    {
+      "id": "54217c84f211814472455148",
+      "firmId": "blueguardian",
+      "firm": "Blue Guardian",
+      "source": "https://blueguardian.com/faq/articles/18426721-account-rules-ownership-devices-and-fair-use",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Account rules: ownership, devices and fair use | Blue Guardian FAQ",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "57100127861c1650ff84b9a0ce7e2ed6564a8acb3820e864df1a39b4635d435d",
+      "afterHash": "ef0eb4a19595cba3d061e85a266d10fbc4d8822698787c36c0e305b6051f989f"
+    },
+    {
+      "id": "0747d3df8efe6cf010d9db6c",
+      "firmId": "blueguardian",
+      "firm": "Blue Guardian",
+      "source": "https://blueguardian.com/faq/articles/18426723-what-happens-if-i-break-a-rule",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "What happens if I break a rule? | Blue Guardian FAQ",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "52954ba3a33a5f8e409fe4da577b0916b15dffe7b4bc7eb63c34e813ac70f721",
+      "afterHash": "50eace1554259f9801615802e49c669281d500c18c71b881a911b45bd4a858dc"
+    },
+    {
+      "id": "a991c62fa93a7bb32b7a0d79",
+      "firmId": "finotivefunding",
+      "firm": "Finotive Funding",
+      "source": "https://finotivefunding.com/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Finotive Funding | Get Funded Up to $200K | Prop Trading Firm",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "65017601279b99b74e54653d6895a4b64cf4ec819a333da0683976a59655b764",
+      "afterHash": "1d8f0af6d1ba8c288a6aa241a6729ff7c1584c7caf40e13ea375ce2f475ba8fb"
+    },
+    {
+      "id": "42c8e35714a51924f5358901",
+      "firmId": "finotivefunding",
+      "firm": "Finotive Funding",
+      "source": "https://finotivefunding.com/es/rules",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Reglas y objetivos de trading | Límites de drawdown de Finotive Funding",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "cc53ede17358071805e55b74037652495c172fdec46ad5609819ab15279b9394",
+      "afterHash": "268a53dc46ffe80382d6a6940a7fca5dd000db5977ac7e44e4501e7e8d6fce60"
+    },
+    {
+      "id": "23583fab609d1b14bd570d8d",
+      "firmId": "finotivefunding",
+      "firm": "Finotive Funding",
+      "source": "https://finotivefunding.com/ms/payouts",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Pembayaran Prop | Mingguan, Kripto & Revolut | Finotive Funding",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "6cc3a5c60aa7a1f4f157250170c9286b5f6b900bbb72f46f0af91afd40ad9ce2",
+      "afterHash": "3d88c90132ea6aadfa10ea254bfa9133879d8f592204d4b67088e2548b4feeb9"
+    },
+    {
+      "id": "092be74f058fcbca1642f9a4",
+      "firmId": "finotivefunding",
+      "firm": "Finotive Funding",
+      "source": "https://finotivefunding.com/payouts",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Prop Firm Payouts | Weekly, Crypto & Revolut | Finotive Funding",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "c0140f65a55363511d681826254a34e2df2a3f2bdef57d045fa3127a580cc0a7",
+      "afterHash": "f167a939154ab62d9ff8913f721acadb1bf30dcc3510aa5ca1baa2af9a07fa23"
+    },
+    {
+      "id": "144207dc03503c88dab952c6",
+      "firmId": "cryptofundtrader",
+      "firm": "Crypto Fund Trader",
+      "source": "https://cryptofundtrader.com/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Crypto Fund Trader - ﻿ Best Trading Prop Firm | Up to $300.000",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "d8531366c9451d922bbcf1bd2e14824f63ec390c1b1ed6881853b21d468721bc",
+      "afterHash": "e247bf5190c6dfa32eb9f38c66377e993ac7027e615a8d84e414e2413db5359b"
+    },
+    {
+      "id": "70ccba74689b9779fc97acd7",
+      "firmId": "cryptofundtrader",
+      "firm": "Crypto Fund Trader",
+      "source": "https://cryptofundtrader.com/choose-your-challenge/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Choose Your Challenge - Crypto Fund Trader",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [
+        "Choose your challenge",
+        "Desired Platform",
+        "METATRADER 5"
+      ],
+      "removedHeadings": [],
+      "beforeHash": "5bc7988480836ad299c45e9a2b63ac77aec75f7b325b40521b69590c7b8cba2a",
+      "afterHash": "4cee69d42b3bc1135bc8f5070013834ff031b64422602715ea270ac1ffa4b73e"
+    },
+    {
+      "id": "7ae1ff7f99a2b981ec5c8cf3",
+      "firmId": "toponetrader",
+      "firm": "Top One Trader",
+      "source": "https://www.toponetrader.com/blog/forex-trading-strategies-explained",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Forex Trading Strategies: Types and How to Build One | Top One Trader",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "3fb89bd096c0e588571fb7ca5309f7c3ca7264f27bc915e68b260af64b97d4f9",
+      "afterHash": "8c759b9abd1b03cf8e7c3a05aa2f289fb3326b39efa0b66c2e0013052179945a"
+    },
+    {
+      "id": "19ed1a47d0af5b7b7b301ebf",
+      "firmId": "toponetrader",
+      "firm": "Top One Trader",
+      "source": "https://www.toponetrader.com/blog/forex-trading-tips-every-trader-must-know",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Forex Trading Tips Every Trader Must Know for Success",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "dcfcfb62e25051fb1e19f37fea3ef92ef14298df1640457d1880096cfabb7c8c",
+      "afterHash": "a69cc03ccf4edbb7d94d7ca6e50866194540f10255f1d4f352cdbf39ac1fec01"
+    },
+    {
+      "id": "e45e614b16af59d995eb7af2",
+      "firmId": "toponetrader",
+      "firm": "Top One Trader",
+      "source": "https://www.toponetrader.com/blog/free-prop-firm-challenge-what-you-need-to-know",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Free Prop Firm Challenge: What You Need to Know",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "23ba259dcec3df7704f0707c9e78d31d9fa295570ef4dca6e61166363fc1338e",
+      "afterHash": "0c27f791813725348cb567a3b180057df617c90be51c291da34aa7c35e73e58c"
+    },
+    {
+      "id": "9efa456f6f08dd80f71b5154",
+      "firmId": "toponetrader",
+      "firm": "Top One Trader",
+      "source": "https://www.toponetrader.com/blog/fxify-review",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "FXIFY Review: Is It Worth It? | Top One Trader Guide",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "102aaa83a6b21d0ab08e09507c687eb3292ec66ba00c01eba07cf7719e2b3147",
+      "afterHash": "eb53c0213a5cf094575cdc73dd107f70a20690467e3c848013ffa1f16eb3bb6e"
+    },
+    {
+      "id": "1c8f2f4c5bb03e6b49c61466",
+      "firmId": "toponetrader",
+      "firm": "Top One Trader",
+      "source": "https://www.toponetrader.com/blog/home-trading-setup-build-a-pro-desk-for-better-focus",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Home Trading Setup | Top One Trader Guide",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "ab753699e1093b7b929ba9578f33cc15306b3ca64c92902e6b3bfe9a97adfc77",
+      "afterHash": "78092aad02946921f5d01482673fec511a8af4bf406f4e43780315770a108426"
+    },
+    {
+      "id": "40819db47bf092333e67b096",
+      "firmId": "thetradingpit",
+      "firm": "The Trading Pit",
+      "source": "https://www.thetradingpit.com/lp/all-rewards",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "All Rewards | TheTradingPit",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "6c506df273c1d6d3fe98a01161e8af6ae8decd0e3e66203fc03b008df24a8a51",
+      "afterHash": "2737fc4b277e04d4f76054c6fdc1e6741466b53ae4c39250069ad262f8eb94a3"
+    },
+    {
+      "id": "30ca59e593c11534dabbd72d",
+      "firmId": "tradeify",
+      "firm": "Tradeify",
+      "source": "https://tradeify.co/post/entry-and-exit-rules-the-ultimate-guide",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Entry and Exit Strategies That Survive Being Tested",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [
+        "Entry and Exit Strategies That Survive Being Tested",
+        "What entry and exit strategies include",
+        "How to identify entry points"
+      ],
+      "removedHeadings": [
+        "Entry and Exit Rules Guide for Planning Every Trade",
+        "Separate a setup from an entry rule",
+        "Build complete entry rules"
+      ],
+      "beforeHash": "985c7bd05e3c165fdd5f66be2ce7cc872f6e364a53e07de60fcd40c5cf205e1c",
+      "afterHash": "adfbb4831b7a17af53e7c1cb5f5bbaac934263c7e711e15b31a10993cf5cc567"
+    },
+    {
+      "id": "57770bc4111b9882c438649f",
+      "firmId": "tradeify",
+      "firm": "Tradeify",
+      "source": "https://tradeify.co/post/futures-trading-news-event-strategies",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Futures News Trading Strategies and Prop Firm Rules",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "1a894e0bc7a195b295812d5c2709b0f8a99e0ecaad2f4227d2a36066bda364bb",
+      "afterHash": "5b223575a0bbc94ae49ee9a3d80ec512e540da8a41f28223483de96846ec58f9"
+    },
+    {
+      "id": "3b818e5c0f8b8244c3d71598",
+      "firmId": "tradeify",
+      "firm": "Tradeify",
+      "source": "https://tradeify.co/post/futures-trading-strategies-pass-prop-evaluations",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Futures Trading Strategies to Pass Prop Evaluations",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "646a346366ed49f85c3e5825200fc0c014a30c68a636b41c7c4ea9c592457a7c",
+      "afterHash": "87ad29ba3eac6f0f8e592e7ebe68658c459980a72f87090b2e3cce221abd0f77"
+    },
+    {
+      "id": "afc70a8f1b2358869f7aa0d7",
+      "firmId": "topstep",
+      "firm": "Topstep",
+      "source": "https://topstep.com/",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Topstep: Futures trading, funded accounts & more.",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "b31b908c9757234f276a8449ea14a5c759247825219ff4f9efa97ee51ab5527e",
+      "afterHash": "e176455ebb67a50375aa701009c570dabbc6c458f81731422984a904bdbcd622"
+    },
+    {
+      "id": "384f2685f41861db99e576cc",
+      "firmId": "myfundedfutures",
+      "firm": "My Funded Futures",
+      "source": "https://myfundedfutures.com/blog/prop-firm-payouts-work",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "How Do Prop Firm Payouts Work",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "fd7be136e70c608b154f3f785d6be385b5726304d00da6157502881648834720",
+      "afterHash": "36caa83f4d9bf3ad7d5141bb6a7c81bd6f17f2644f707b738eff6709f9c1a84a"
+    },
+    {
+      "id": "b21a2bc1a741070e36f01649",
+      "firmId": "myfundedfutures",
+      "firm": "My Funded Futures",
+      "source": "https://myfundedfutures.com/blog/prop-firm-plans-no-daily-loss-limit",
+      "detectedAt": "2026-12-12T15:32:55.440264+00:00",
+      "kind": "page_changed",
+      "status": "review_pending",
+      "comparisonChannel": "html",
+      "title": "Benefits of Trading With Prop Firm Plans With No Daily Loss Limit",
+      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
+      "addedHeadings": [],
+      "removedHeadings": [],
+      "beforeHash": "4f647cc4590134d3c78e3132f0a2c60cd2c11684c247fa22d907f6c482a23551",
+      "afterHash": "ba84933dac623377965cd9ac32e694d0e5473c613d6ff18b2f0ea72f43417441"
+    },
     {
       "id": "8c97234e52a37f3596656fc1",
       "firmId": "e8markets",
@@ -2765,38 +3279,6 @@
       "removedHeadings": [],
       "beforeHash": "528bf8a4be4a25c0a0f5b5332eff32c25d58e1783d2dc2cf7c2b29f0dc9e56ef",
       "afterHash": "f4328c2d633361c9c620e577e5b7d2a4e671e5199708c7fca08b1e83aa6310bb"
-    },
-    {
-      "id": "f2e30e4acacc97f7a0916920",
-      "firmId": "cryptofundtrader",
-      "firm": "Crypto Fund Trader",
-      "source": "https://cryptofundtrader.com/blog",
-      "detectedAt": "2026-12-09T12:40:36.512700+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Blog - Crypto Fund Trader",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "2916d9dba5e624e887cfe26cf763cf0cc410707dd7e1091a031032deef4dab4b",
-      "afterHash": "6d2347abf61a9bd318787556fdf3f58b9df9cde33e840d07b2e32093208cbe47"
-    },
-    {
-      "id": "8c44d1fc4f2a00733317472d",
-      "firmId": "cryptofundtrader",
-      "firm": "Crypto Fund Trader",
-      "source": "https://cryptofundtrader.com/blog/",
-      "detectedAt": "2026-12-09T12:40:36.512700+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Blog - Crypto Fund Trader",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "2916d9dba5e624e887cfe26cf763cf0cc410707dd7e1091a031032deef4dab4b",
-      "afterHash": "6d2347abf61a9bd318787556fdf3f58b9df9cde33e840d07b2e32093208cbe47"
     },
     {
       "id": "4450ca017b6c4ca4cedd4330",
@@ -10218,468 +10700,6 @@
       "removedHeadings": [],
       "beforeHash": "62ee3aa5c71fab58c9ba9ddf7c0b0f3ffa7e120d57b3e884a36f7dc2227765e5",
       "afterHash": "52a11fbc5ccaaf0c0d51729ef694be8588f8ccedd9f476d425a6815be425700a"
-    },
-    {
-      "id": "207ba00bc986be1f96965766",
-      "firmId": "wsfunded",
-      "firm": "WSFunded",
-      "source": "https://wsfunded.com/faq",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Preguntas frecuentes | Wall Street Funded",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "09f8269222e2e9bd4d3f344a1765a9c76ca3c810509093da404249fa89f1606d",
-      "afterHash": "119e121de070e8932f931b5d812f2976ad7561d0ce3325f9ec9dcbcaa6139321"
-    },
-    {
-      "id": "d3ea74d93e20f0ff107dc03d",
-      "firmId": "wsfunded",
-      "firm": "WSFunded",
-      "source": "https://wsfunded.com/blog",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Blog de trading y prop firms | Wall Street Funded",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "7fb3e7e525add78bd9402be41047c7ac841225ade02182a4e3070fae557b5f02",
-      "afterHash": "c3271c5f3385539b869aad7dfd35ceb20c384cdc704542ec7a277fbde684e2c0"
-    },
-    {
-      "id": "5cc54f466dcba89d5d6e7451",
-      "firmId": "thetradingpit",
-      "firm": "The Trading Pit",
-      "source": "https://thetradingpit.com/",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Home | TheTradingPit",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [
-        "GET 40% OFF"
-      ],
-      "removedHeadings": [
-        "50% OFF SELECTED ACCOUNTS"
-      ],
-      "beforeHash": "19a2012c1f3e1cb7a989650b8cd8f0ca4f1ee878e3dc90f6a9a011a8869f6f52",
-      "afterHash": "c77287783604745f79fc3c9f9927a88b237240cc9c9bcb9f30cdaf5bfdb3ec94"
-    },
-    {
-      "id": "429b969925c464e52ed03711",
-      "firmId": "thetradingpit",
-      "firm": "The Trading Pit",
-      "source": "https://www.thetradingpit.com/lp/all-rewards",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "All Rewards | TheTradingPit",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "c386f3b9faeaee18e2b0abab4b11c24ebc877ef352683e7d7ab8681c0fbe9892",
-      "afterHash": "758d8a236c0b994f4fc025c607df6bb7b2d20b845445ccd815d9c408f3db61b1"
-    },
-    {
-      "id": "c0ee282f82a38b4e98d59d71",
-      "firmId": "toponetrader",
-      "firm": "Top One Trader",
-      "source": "https://www.toponetrader.com/blog/top-7-prop-trading-firms-for-us-traders",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "prop firms for us traders |Topoetrade",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "00d90e194c2181cf31994a2296dc1d904c9a34a7dd3a46f7d0fb7617a1169131",
-      "afterHash": "e076ad5f18873cdd6b1f188564e31a3e8e80b20eac52ab04893e2939bc7c3808"
-    },
-    {
-      "id": "7e0dcd50608fbabc17cec3f3",
-      "firmId": "toponetrader",
-      "firm": "Top One Trader",
-      "source": "https://www.toponetrader.com/blog/top-forex-trading-patterns-to-pass-prop-firm-challenges",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Forex Trading Patterns for Prop Firm Challenges | Top One Trader",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "0fef7f2b1419ebbe07ea9c6b1489ded2efebe6b154161940c62ed3452ffd8beb",
-      "afterHash": "58b970dac67971b46788cdbb9aca812c274a865dd10d5298796247c08f86a168"
-    },
-    {
-      "id": "2d0a634311202065221d7bce",
-      "firmId": "toponetrader",
-      "firm": "Top One Trader",
-      "source": "https://www.toponetrader.com/blog/top-prop-firms-with-the-best-spreads",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Official page updated",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "363888ef7a8fa3f6894e9037e0d0fef7a942895e3f50f570efd5850713e4e044",
-      "afterHash": "e044ba68b1e3ff6be1d9a479c900d1c009ed01bba36f996805062829ab7f20ee"
-    },
-    {
-      "id": "eca341eb495229a3167da406",
-      "firmId": "toponetrader",
-      "firm": "Top One Trader",
-      "source": "https://www.toponetrader.com/blog/top-proprietary-trading-firms-and-how-to-get-funded",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Best Prop Trading Firms in 2026: Top Firms & How to Get Funded | Top One Trader",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "9da32e81f4b970868bdfbdbed113d71bd8d9108086ef2b647ab9c68d19922c34",
-      "afterHash": "7952cdea718de3bb69b61039a51f43e9701907ef3d815136977eec3f2526010c"
-    },
-    {
-      "id": "86dbb9028b57ff3bac2a9cd0",
-      "firmId": "toponetrader",
-      "firm": "Top One Trader",
-      "source": "https://www.toponetrader.com/blog/trader-tax-status",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Trader Tax Status Explained | Top One Trader Guide",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "60cb5b7223b22598b6c31acc36f6ce68dfb21f5d9d3d9d131706bc19e8028bb5",
-      "afterHash": "cd7c98bef3f0ef69d9c11c226144479480a97bf72ee2479465cf5db53820e97b"
-    },
-    {
-      "id": "8a1df9172bb3feb41fd159b7",
-      "firmId": "fortraders",
-      "firm": "For Traders",
-      "source": "https://fortraders.com/",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "For Traders | Prop Trading Firm | Funded Accounts up to $200K",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "c9d99d342da9a8f0fa8f50765708cd85481eebb18f2546a5e77d6c936facc7e0",
-      "afterHash": "db6edb661069bf6a6fe04e1fade0c0d45ed2bf3135ce54274616ea6eb4a07515"
-    },
-    {
-      "id": "eac0fd60f8065d72fa3bb9ef",
-      "firmId": "fortraders",
-      "firm": "For Traders",
-      "source": "https://fortraders.com/blog/what-is-cfd-trading",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "What Is CFD Trading? A Plain-English Guide With Real Numbers | For Traders",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [
-        "What is CFD trading? The definition in one sentence",
-        "What does CFD stand for?",
-        "CFD meaning across the common phrasings"
-      ],
-      "removedHeadings": [
-        "What Does CFD Stand For? Contract for Difference Meaning",
-        "CFD in one sentence",
-        "What you actually own when you open a CFD"
-      ],
-      "beforeHash": "6ddc8822544ec870991aeb567378ab9b9301bf1e0a1a0944e6ebcf12d526a963",
-      "afterHash": "c9a2952da3d9f093c03b426f93a75a62ccc52ac722e74ae83c56640361e5278e"
-    },
-    {
-      "id": "c24371ff43a0d97d024e9725",
-      "firmId": "cryptofundtrader",
-      "firm": "Crypto Fund Trader",
-      "source": "https://cryptofundtrader.com/",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Crypto Fund Trader - ﻿ Best Trading Prop Firm | Up to $300.000",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "5e980f74898db17cb2a98a1e0e0ed2857d745e3651ec9d9cd7291202da411108",
-      "afterHash": "6ca584e2d8ab2bc45403282d1ce7cc487541c5b1e01d3893fc9b7dd93281c040"
-    },
-    {
-      "id": "a2e13688b4968dfcfaf380f5",
-      "firmId": "topstep",
-      "firm": "Topstep",
-      "source": "https://www.topstep.com/blog/futures-vs-equity-options",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Futures vs. equity options: key differences explained",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "824f877eb32731940af7c03081c054ffdb65446c1dd26f49e03a8a9a2d947bf6",
-      "afterHash": "a8a23ffbc0f7322139d44e7f66faff6f630f06999484d713c4da245fb768d2dd"
-    },
-    {
-      "id": "e85eb818a186763d32bd4bd2",
-      "firmId": "bemfunding",
-      "firm": "BEM Funding",
-      "source": "https://bemfunding.com/",
-      "detectedAt": "2026-11-28T08:52:43.125857+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "BEM Funding | Prop Trading Firm — Funded Accounts up to $200K",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "39d88e02a0d45b9ac8badbef19ebecc551ae604346bb4b4ef864e76b3b50ad7b",
-      "afterHash": "7b8634936bebc8cf899be5971572b6c04f2a44e6c74d3ea751f0663e32ab4db5"
-    },
-    {
-      "id": "5f42e6940978719016136c10",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Forex Prop Firm: Get Funded - Get Paid | Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "a3dd62a9815feddce7f9000ea6e0154f475c0148f64910f999cf5c959d02bca2",
-      "afterHash": "b5fe9d66a7efc6125c8cb02d1851d9f3e249e8a5bec1fad71509f877a8dcbf29"
-    },
-    {
-      "id": "9a8dee1dd37dbf9843277a5c",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/faqs",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "FAQ | Maven Trading Questions Answered | Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [
-        "FLASH SALE!"
-      ],
-      "removedHeadings": [],
-      "beforeHash": "98a32bb333dde3353651fe2ab808c8e6bf87663c9ef14281d88cf547bfeedc99",
-      "afterHash": "54f56850b69619d40d3770dd9fd466323a7192bd50a4f866dcdd15e45964aa9d"
-    },
-    {
-      "id": "427ef8d19a21b7c0765ab3d1",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/blog",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Blog | Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "8963987de1e56ce965b45a938128f174907d3cf3cf9ed9cf485c7bbb46171c91",
-      "afterHash": "72501bc4e12ea80e8ef2b84dfc406fbf6e089b26ce12520f0647a1eb329aad64"
-    },
-    {
-      "id": "4acca90f87782854446af191",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/challenges/1-step",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "1-Step Challenge | Get Funded in One Step Fast | Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "acdfc75a088cbaf51bebe6e9dfd95331ac22c0db93e3259dec4911216a32689d",
-      "afterHash": "7fa82f80efd4fa84a4d09570396fa875da3485b7f8ff0d28e0b644e80d746ca2"
-    },
-    {
-      "id": "2a50e6a12dcd1d66ecccdc7f",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/challenges/2-step",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "2-Step Challenge | No Time Limits | Get Funded with Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "7a93b9071ef197b011628ec822eb1b930c01940a122af1fe92c27124f156cfcc",
-      "afterHash": "0dcbf9dfabdd012d5e842ff15661a355112890661ca56612ee2167e9d28f0b2e"
-    },
-    {
-      "id": "bd80adcbeeeca37b2695faad",
-      "firmId": "maventrading",
-      "firm": "Maven Trading",
-      "source": "https://maventrading.com/challenges/3-step",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "3-Step Challenge | Skill-Driven, Three-Phase Funded Trading | Maven Trading",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "aa08043743101005a7e8c9823633cdf443fdb080198a2677aaf0e8e3911ec0d4",
-      "afterHash": "4c3ef75ab831f09418d03f92aa71fd74546d403f46c27194a031e3ad0f43a5ec"
-    },
-    {
-      "id": "19232692d45693c80010d8d6",
-      "firmId": "alphacapitalgroup",
-      "firm": "Alpha Capital Group",
-      "source": "https://alphacapitalgroup.uk/product",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Prop Firm Evaluations | Alpha One, Pro, Swing & Direct",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "f2b5a6d936c246a82e0972c125bb99f01cb93c7db312e00501f3c560cb2498d6",
-      "afterHash": "a875a775d262331131c1d3e0ceb1176a71a971647311ca97a6aa11d91db219a3"
-    },
-    {
-      "id": "94c62ce2f6eb7dc65995b386",
-      "firmId": "fundingpips",
-      "firm": "FundingPips",
-      "source": "https://help.fundingpips.com/hc/en-us/articles/52074915619217-Refer-a-Friend",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "article_api",
-      "title": "Refer a Friend",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "602caaa186c9fa592f79af4f4679a4e88b86190cf76823faefef29eaab3c3225",
-      "afterHash": "d984e7d956bb669c54a6c1344827a23a1e04d6f21cc9ee18527c021993c11341"
-    },
-    {
-      "id": "ad6faf2b805637e03230c8e7",
-      "firmId": "fundingpips",
-      "firm": "FundingPips",
-      "source": "https://help.fundingpips.com/hc/en-us/articles/44390730743825-Get-Started",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "article_api",
-      "title": "Get Started",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "49ede0ae9d8162af5e85af8d935a3a177e0f93c636b84504c0130b0977adc705",
-      "afterHash": "6dd6f46eae293b23ec78a0f5035dce3c15e00b903dc53d67ccb8d338e478c4c7"
-    },
-    {
-      "id": "f4ec29d2875d4493e477cf5f",
-      "firmId": "e8markets",
-      "firm": "E8 Markets",
-      "source": "https://e8markets.com/",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "c02efc9275dce589c73add1fa5bdfc6782ad0c92f3810fd42fa751d862ed01e2",
-      "afterHash": "27f0a1b23be2ad406a76c4fcf9cf9e4bc4171f9f94ff0aef4822377641c50ce8"
-    },
-    {
-      "id": "df00746883e2d1896d5aab8b",
-      "firmId": "e8markets",
-      "firm": "E8 Markets",
-      "source": "https://e8markets.com/e8-markets-discount-code",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Discount Codes & Promo Offers · E8Markets",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "0f005e86e74e087e87113ce6f92924fcbbc4774629753fe8c8c6e598f8e30ae9",
-      "afterHash": "0314835591709f7f89c68dd876299905926c2ecaea9fdb5572b01590fa216808"
-    },
-    {
-      "id": "c92dd8eb288f758b27729deb",
-      "firmId": "e8markets",
-      "firm": "E8 Markets",
-      "source": "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Everything about Payouts (When, How, How fast..) | E8 Markets Help Center",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "aeb98c2cf27cfb99d630764c2e185fc8135e9ee393a35565d1562036ef7cf05e",
-      "afterHash": "ed8753b41369bfd2f0f5ac86b943e7f21ea2c8304d3015789f0ba9c7d230999f"
-    },
-    {
-      "id": "dbc9dd8896d1bc63ff95b0c7",
-      "firmId": "e8markets",
-      "firm": "E8 Markets",
-      "source": "https://help.e8markets.com/en/articles/6929927-trading-policies-and-prohibited-trading-strategies",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "Trading Policies and Prohibited Trading Strategies | E8 Markets Help Center",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "bf1e0924c9a87d37801eea9b71d98c22e2dbccee458a250ce7d9cbe5173151a1",
-      "afterHash": "9e645950c0d01a5b84202e7f1b02340edcafa4f8d9b2913ff7e81f11e5a99fd5"
-    },
-    {
-      "id": "2772425f2e3abb2b1fab578e",
-      "firmId": "ftmo",
-      "firm": "FTMO",
-      "source": "https://ftmo.com/en/2-step-challenge/",
-      "detectedAt": "2026-11-27T09:38:18.295540+00:00",
-      "kind": "page_changed",
-      "status": "review_pending",
-      "comparisonChannel": "html",
-      "title": "FTMO Challenge: 2-Step | FTMO.com",
-      "summary": "A change was detected on this official page. Its meaning and account applicability have not been verified.",
-      "addedHeadings": [],
-      "removedHeadings": [],
-      "beforeHash": "474d4751670101752abd141531edd729ad7fe852fc99ec53a88f6201bb6489a2",
-      "afterHash": "1556f8646686ab66846927d0e054ac25305aa4568e71ce5bfea268e6704ba782"
     }
   ],
   "limits": {
