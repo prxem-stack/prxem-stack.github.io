@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T15:18:35.108337+00:00",
+  "checkedAt": "2026-12-12T09:42:29.751779+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -89,7 +89,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "55d924d62b11855946fade6b93a1b1d49af80780c7e736901158e8c02b26c0d0"
+          "sha256": "966b23cfc5bdabf2622deffb06bc57737a6ba68cc18063dde2d14bf50eafa913"
         }
       }
     },
@@ -100,7 +100,7 @@
       "evidence": {
         "https://maventrading.com/": {
           "status": "fetched",
-          "sha256": "55d924d62b11855946fade6b93a1b1d49af80780c7e736901158e8c02b26c0d0"
+          "sha256": "966b23cfc5bdabf2622deffb06bc57737a6ba68cc18063dde2d14bf50eafa913"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
+          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
+          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
+          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
+          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f00e6e7d4cccfde45884e2f9bdb85a225cb6517c473a44495c27317530b35de3"
+          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
         }
       }
     },
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "f1607281d1d59cc5e133b447bde64b8fde059e40375274512b3a5ad73733108d"
+          "sha256": "82bf465e75d66b5bbe57d259b9195aa144d126dba0136e2443ce17c088de015d"
         }
       }
     },
@@ -483,15 +483,15 @@
       "evidence": {
         "https://maventrading.com/faqs": {
           "status": "fetched",
-          "sha256": "a7df668de123c509558ec2750cbd9c39f0d653203b35e8c8c55ff0d5510733a6"
+          "sha256": "ba9dc606ec6922ebf7014dbe321f5d764b4a35938b6ae80856cb7955871c0977"
         },
         "https://maventrading.com/terms-and-conditions": {
           "status": "fetched",
-          "sha256": "ebb16a997d4f136c3f7d1f88c65ec0a202eed562fa9700e85c48b44e01150564"
+          "sha256": "7e042b6a5090c9b1c546ab5ee943e9cc94861026c04309637a0d520d6a7647b2"
         },
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
+          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
         }
       }
     },
@@ -502,7 +502,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
+          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
         }
       }
     },
@@ -513,7 +513,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
+          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
         }
       }
     },
@@ -524,7 +524,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
+          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
         }
       }
     },
@@ -535,7 +535,7 @@
       "evidence": {
         "https://maventrading.com/pricing": {
           "status": "fetched",
-          "sha256": "85cfd2fcbfa9a0a1be55d69971d397979812e619c85d793ef50aba3de68b029a"
+          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
         }
       }
     },
@@ -568,7 +568,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "8fdf99426c2d8ab27dadf0a78fc06c46d1680abba2c3344e175b78e972d4ff73"
+          "sha256": "2408b2a49c2be5574be644a407b064ce1c5ddd61d5f955420bdba9ccc712dea1"
         }
       }
     },
