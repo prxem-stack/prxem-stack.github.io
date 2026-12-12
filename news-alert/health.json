@@ -1,43 +1,43 @@
 {
-  "checkedAt": "2026-12-11T09:42:59Z",
+  "checkedAt": "2026-12-12T02:51:48Z",
   "sources": {
     "bea": {
       "status": "ok",
-      "checkedAt": "2026-12-11T09:42:59Z",
-      "lastSuccessAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
+      "lastSuccessAt": "2026-12-12T02:51:48Z",
       "records": 51
     },
     "fed": {
       "status": "ok",
-      "checkedAt": "2026-12-11T09:42:59Z",
-      "lastSuccessAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
+      "lastSuccessAt": "2026-12-12T02:51:48Z",
       "records": 14
     },
     "ecb": {
       "status": "ok",
-      "checkedAt": "2026-12-11T09:42:59Z",
-      "lastSuccessAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
+      "lastSuccessAt": "2026-12-12T02:51:48Z",
       "records": 248
     },
     "ons": {
       "status": "ok",
-      "checkedAt": "2026-12-11T09:42:59Z",
-      "lastSuccessAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
+      "lastSuccessAt": "2026-12-12T02:51:48Z",
       "records": 37
     },
     "bls": {
       "status": "error",
-      "checkedAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
       "lastSuccessAt": "2026-12-01T12:13:28Z",
       "records": 7,
       "error": "BLS primary: HTTP Error 403: Forbidden; FRED fallback: FRED 10: schedule table missing"
     },
     "fed-news": {
       "status": "ok",
-      "checkedAt": "2026-12-11T09:42:59Z",
-      "lastSuccessAt": "2026-12-11T09:42:59Z",
+      "checkedAt": "2026-12-12T02:51:48Z",
+      "lastSuccessAt": "2026-12-12T02:51:48Z",
       "records": 20
     }
   },
-  "futureEvents": 119
+  "futureEvents": 117
 }
