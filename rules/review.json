@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T04:36:30.697638+00:00",
+  "checkedAt": "2026-12-13T21:51:36.396077+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "82bf465e75d66b5bbe57d259b9195aa144d126dba0136e2443ce17c088de015d"
+          "sha256": "d0137de65b4d34af92554b8ce06853172466be40af91087b54cb344f5020cb29"
         }
       }
     },
