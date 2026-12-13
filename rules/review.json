@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T09:42:29.751779+00:00",
+  "checkedAt": "2026-12-13T04:36:30.697638+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
+          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
+          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
+          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
+          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "c64e2f5fb5eb85cd4807f3f409dc904ba71862e961e32252c2a0d4f86806d004"
+          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
         }
       }
     },
@@ -298,7 +298,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
+          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -313,7 +313,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
+          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -328,7 +328,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
+          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
