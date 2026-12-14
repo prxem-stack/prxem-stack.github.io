@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T21:51:36.396077+00:00",
+  "checkedAt": "2026-12-14T14:23:32.477010+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
+          "sha256": "b7a9974fbee0e47792b8cb8b3850b83f6a20ca5800f57554a4d8b85706b9a6b0"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
+          "sha256": "b7a9974fbee0e47792b8cb8b3850b83f6a20ca5800f57554a4d8b85706b9a6b0"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
+          "sha256": "b7a9974fbee0e47792b8cb8b3850b83f6a20ca5800f57554a4d8b85706b9a6b0"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
+          "sha256": "b7a9974fbee0e47792b8cb8b3850b83f6a20ca5800f57554a4d8b85706b9a6b0"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "24266f413bf170d1e6ea87ce2ea6da9a8c4fd96a54120d12d9aebdaa07a188e2"
+          "sha256": "b7a9974fbee0e47792b8cb8b3850b83f6a20ca5800f57554a4d8b85706b9a6b0"
         }
       }
     },
@@ -298,11 +298,11 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
+          "sha256": "ad90828ca8bb816c223a7e7eb8e340d6691cb6fdedd2dfa0af04296cafce65cb"
         }
       }
     },
@@ -313,11 +313,11 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
+          "sha256": "ad90828ca8bb816c223a7e7eb8e340d6691cb6fdedd2dfa0af04296cafce65cb"
         }
       }
     },
@@ -328,11 +328,11 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "e36c45f072fa3f4df8fd09a56b45156a090f31debf74b5a3ece6e92764c5c3e8"
+          "sha256": "caeee97ca53fd7b4a8fab8423cb3c14d0b6fe27ef8cffe1021d9027863eea1ed"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "25ffe02cc6ff8d7ec5dad88ca38a551b8b0a8481d0ad7305d79e1aa747794b67"
+          "sha256": "ad90828ca8bb816c223a7e7eb8e340d6691cb6fdedd2dfa0af04296cafce65cb"
         }
       }
     },
@@ -391,7 +391,7 @@
         },
         "https://help.e8markets.com/en/articles/15274219-e8-pro": {
           "status": "fetched",
-          "sha256": "ed77168746bd0d8cae0aa6a2a0a105459b2f7c6592e68a7352c040ac684a4739"
+          "sha256": "b5794649d443edaa0a647acadc86ffc8d653cefdb13ef7111ad322fed980eb3c"
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
