@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T14:04:05.543683+00:00",
+  "checkedAt": "2026-12-16T08:39:57.959297+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "55fddeaa769c43105694bed35902c598200aedf03faeee1067a87fa1577ccd09"
+          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "55fddeaa769c43105694bed35902c598200aedf03faeee1067a87fa1577ccd09"
+          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "55fddeaa769c43105694bed35902c598200aedf03faeee1067a87fa1577ccd09"
+          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "55fddeaa769c43105694bed35902c598200aedf03faeee1067a87fa1577ccd09"
+          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "55fddeaa769c43105694bed35902c598200aedf03faeee1067a87fa1577ccd09"
+          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
         }
       }
     },
@@ -568,7 +568,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "2408b2a49c2be5574be644a407b064ce1c5ddd61d5f955420bdba9ccc712dea1"
+          "sha256": "d1a9ba76f42f1a07f50ad143e793bccc36be31543ff34614e524ad88765a056a"
         }
       }
     },
