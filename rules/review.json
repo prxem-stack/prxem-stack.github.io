@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T08:39:57.959297+00:00",
+  "checkedAt": "2026-12-16T21:10:57.899090+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "bc8d7c79c5f8b7af4d222081256c82f62b3db97f04cbce7d012ff882699f1fbc"
+          "sha256": "3a8977577b12a06eada8fffb5d15dd1e443098402569d832b0504d5c09451613"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
+          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
+          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
+          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
+          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "91ad4013c1e6f4c56b3d4130de2cbdd56905eda38380b1ace52cae2d767ad713"
+          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "77181be564ed0520fd3495867f891d68ec54584ae0779fbb5de3b16586a95ce8"
+          "sha256": "2417078718544d4d954cb33b6e367f84e50c26cf3a0730995c47181aa8b91343"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "77181be564ed0520fd3495867f891d68ec54584ae0779fbb5de3b16586a95ce8"
+          "sha256": "2417078718544d4d954cb33b6e367f84e50c26cf3a0730995c47181aa8b91343"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "f098aa723998444c2d35a76afef8d648ce2a43ace4f11f0c8c268cc138a16b94"
+          "sha256": "7f9355703202877379c3804061311085ab9378ef2e69db1d3e4e5a8b398ffb34"
         }
       }
     },
