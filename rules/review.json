@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T21:10:57.899090+00:00",
+  "checkedAt": "2026-12-17T06:01:27.790716+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
+          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
+          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
+          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
+          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "441bad0bf2e395371a049d06c00fc10b41515fa8eb56f6f3693f59e75aa3b593"
+          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
         }
       }
     },
@@ -376,7 +376,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "319f9a335b905724c808df605c4cb4e0dfdcfc10910e8ebc137a4d9a7682a805"
+          "sha256": "00b3bee59111e326bab8b7d4e2b36a8f262e3cb2367be788949f6d0568d2a619"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "7f9355703202877379c3804061311085ab9378ef2e69db1d3e4e5a8b398ffb34"
+          "sha256": "79fbb827d9a450386289da79c306d2d88e2010b1f457055bf6cce46f42e70c53"
         }
       }
     },
