@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T06:01:27.790716+00:00",
+  "checkedAt": "2026-12-17T13:20:29.545865+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -21,7 +21,7 @@
       "evidence": {
         "https://ftmo.com/en/": {
           "status": "fetched",
-          "sha256": "07f72bdda96992584a2391b2f17f30d887e6389257f14c1a997278dff338760f"
+          "sha256": "61ede888c07987496fea65a2734f896bcaafa28981598d4b1887bf1601981c88"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
+          "sha256": "b2637153b10a10beef7b2566872c26c9c025541f11246d8a756afc8220856add"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
+          "sha256": "b2637153b10a10beef7b2566872c26c9c025541f11246d8a756afc8220856add"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
+          "sha256": "b2637153b10a10beef7b2566872c26c9c025541f11246d8a756afc8220856add"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
+          "sha256": "b2637153b10a10beef7b2566872c26c9c025541f11246d8a756afc8220856add"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fa71484e134e0ce5f1fa417a23191464c9e1357d310e4634e8afb17a75e4a005"
+          "sha256": "b2637153b10a10beef7b2566872c26c9c025541f11246d8a756afc8220856add"
         }
       }
     },
@@ -268,11 +268,11 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "fde6728a88799f5cdc58233a03ea205fc6401c9cd6bc5fa49553a69ffa95b310"
+          "sha256": "1141d3e21b60c14d7d46804fb60712295ad766dfc8b438685d2b126852ab63bb"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
-          "sha256": "50b5d1c9f2dacb11be18853bf7229bd0f22d34ce61663b1d881b128c73636584"
+          "sha256": "27db331857ded01f35d868c54955ae68baee7a7b902e5c02c09d35d81521d5fe"
         }
       }
     },
@@ -283,11 +283,11 @@
       "evidence": {
         "https://ftmo.com/en/trading-objectives/": {
           "status": "fetched",
-          "sha256": "fde6728a88799f5cdc58233a03ea205fc6401c9cd6bc5fa49553a69ffa95b310"
+          "sha256": "1141d3e21b60c14d7d46804fb60712295ad766dfc8b438685d2b126852ab63bb"
         },
         "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
           "status": "fetched",
-          "sha256": "50b5d1c9f2dacb11be18853bf7229bd0f22d34ce61663b1d881b128c73636584"
+          "sha256": "27db331857ded01f35d868c54955ae68baee7a7b902e5c02c09d35d81521d5fe"
         }
       }
     },
@@ -376,7 +376,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "00b3bee59111e326bab8b7d4e2b36a8f262e3cb2367be788949f6d0568d2a619"
+          "sha256": "319f9a335b905724c808df605c4cb4e0dfdcfc10910e8ebc137a4d9a7682a805"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "79fbb827d9a450386289da79c306d2d88e2010b1f457055bf6cce46f42e70c53"
+          "sha256": "1cae3db382230d45bd8750feb07d3c01086f780666489620e82714ab18bd654e"
         }
       }
     },
