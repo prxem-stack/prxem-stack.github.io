@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17T20:29:58.219972+00:00",
+  "checkedAt": "2026-12-17T20:33:34.410620+00:00",
   "status": "ok",
-  "accepted": 16,
+  "accepted": 17,
   "receipts": {
     "e899b497-905a-4e02-ae70-426a9ca36ee1": {
       "state": "accepted",
@@ -98,6 +98,12 @@
       "at": "2026-12-15T07:58:32.463223+00:00",
       "title": "1 economic news update",
       "providerId": "projects/prop-firm-news-alert/messages/-6409656302358063092"
+    },
+    "auto-19564326ae24cd2f597bcef8": {
+      "state": "accepted",
+      "at": "2026-12-17T20:33:34.410620+00:00",
+      "title": "1 economic news update",
+      "providerId": "projects/prop-firm-news-alert/messages/8295339359683900346"
     }
   },
   "note": "Accepted by FCM does not confirm delivery to a phone"
