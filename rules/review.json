@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T13:20:29.545865+00:00",
+  "checkedAt": "2026-12-17T22:12:08.828224+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -568,7 +568,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "d1a9ba76f42f1a07f50ad143e793bccc36be31543ff34614e524ad88765a056a"
+          "sha256": "80bad430b6f38d65fc39b6bd4026c3be5c5dcaac1e65cad651fb1067d48bcfaa"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "1cae3db382230d45bd8750feb07d3c01086f780666489620e82714ab18bd654e"
+          "sha256": "e7509381ffd6dafb917deff8d27834bab5854225329199498aed113dfff73061"
         }
       }
     },
