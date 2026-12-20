@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T12:31:45.215933+00:00",
+  "checkedAt": "2026-12-20T21:43:00.864538+00:00",
   "firms": {
     "fundingpips": {
       "sources": [
@@ -16,7 +16,7 @@
         "https://ftmo.com/en/trading-objectives/"
       ],
       "digest": "c2a16970b2e3228d4a935cf8b86865ce4c78f2d4eef07131042f088aca2eac16",
-      "lastSuccessfulCheck": "2026-12-20T12:31:45.215933+00:00",
+      "lastSuccessfulCheck": "2026-12-20T21:43:00.864538+00:00",
       "status": "review_pending",
       "reviewRequired": true,
       "changedAt": "2026-12-17T13:20:29.626355+00:00"
@@ -26,7 +26,7 @@
         "https://help.fundednext.com/en/collections/11026230-trading-rules-guidelines"
       ],
       "digest": "37f1ad330a2958b3be8e0355505be35c1842dd726044afd1e96346fd8fdb2633",
-      "lastSuccessfulCheck": "2026-12-20T12:31:45.215933+00:00",
+      "lastSuccessfulCheck": "2026-12-20T21:43:00.864538+00:00",
       "status": "review_pending",
       "reviewRequired": true,
       "changedAt": null
@@ -36,7 +36,7 @@
         "https://help.e8markets.com/en/articles/6929927-trading-policies-and-prohibited-trading-strategies"
       ],
       "digest": "c123a212f03d95c03c317dcc3e7be85e3772a8ed50aa3945ec2a373f3f1725d2",
-      "lastSuccessfulCheck": "2026-12-20T12:31:45.215933+00:00",
+      "lastSuccessfulCheck": "2026-12-20T21:43:00.864538+00:00",
       "status": "review_pending",
       "reviewRequired": true,
       "changedAt": "2026-12-15T14:04:05.608248+00:00"
@@ -46,7 +46,7 @@
         "https://help.alphacapitalgroup.uk/en/collections/19682652-trading-rules"
       ],
       "digest": "bc54fc58091ee593e31302e277c1bb71c31e4c3737e160f98744f2740765678c",
-      "lastSuccessfulCheck": "2026-12-20T12:31:45.215933+00:00",
+      "lastSuccessfulCheck": "2026-12-20T21:43:00.864538+00:00",
       "status": "review_pending",
       "reviewRequired": true,
       "changedAt": "2026-10-29T05:55:23.117699+00:00"
@@ -56,7 +56,7 @@
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices"
       ],
       "digest": "1831301fde8048223c6b141772d0e9d51cd8898b65a0bfd987429a5b2914eb95",
-      "lastSuccessfulCheck": "2026-12-20T12:31:45.215933+00:00",
+      "lastSuccessfulCheck": "2026-12-20T21:43:00.864538+00:00",
       "status": "review_pending",
       "reviewRequired": true,
       "changedAt": "2026-12-19T05:23:35.646030+00:00"

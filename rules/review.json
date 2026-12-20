@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T12:31:45.148254+00:00",
+  "checkedAt": "2026-12-20T21:43:00.791832+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "a051a1a6d2cb02cea67e82af753b2ea41423cf78c90e4b5757c5ea1bf95d4668"
+          "sha256": "c91dd5119c52514ba755fc5d634528175cbd708914dba0cc24370aa6dd075553"
         }
       }
     },
