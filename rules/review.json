@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T14:15:51.989582+00:00",
+  "checkedAt": "2026-12-22T19:42:04.047774+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -302,7 +302,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "sha256": "11d60f49cdb6646ff5ade48384e0e3459dd518c92697ceb6a911faa06e83aa14"
         }
       }
     },
@@ -317,7 +317,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "sha256": "11d60f49cdb6646ff5ade48384e0e3459dd518c92697ceb6a911faa06e83aa14"
         }
       }
     },
@@ -332,7 +332,7 @@
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "sha256": "11d60f49cdb6646ff5ade48384e0e3459dd518c92697ceb6a911faa06e83aa14"
         }
       }
     },
