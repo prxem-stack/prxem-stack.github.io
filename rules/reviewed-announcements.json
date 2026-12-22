@@ -200,6 +200,12 @@
         "ftmo.two"
       ],
       "appliesTo": "FTMO CFD platforms; phase and purchase cohort not distinguished in the announcement."
+    },
+    {
+      "firm": "GOAT Funded Trader",
+      "kind": "new",
+      "text": "Updated 2 Dec 2026: Goat Guard on funded 1-Step, 2-Step GOAT and 2-Step Premium accounts uses a 1% combined floating-loss trigger for accounts purchased on or after this date; earlier cohorts keep the 2% trigger. New-cohort trigger consequences are successive profit-share reductions (60%, 40%, 20%), then account breach; earlier cohorts get one reduction (to 50%), then breach. Excludes Instant Funding, GOAT Blitz, Pay Later and 2-Step GOAT 1% Floating, which retain their separate stated rules.",
+      "source": "https://help.goatfundedtrader.com/en/articles/10742107-what-is-goat-guard"
     }
   ]
 }
