@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T15:40:26.640467+00:00",
+  "checkedAt": "2026-12-22T00:44:54.720861+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "460fcd0364a3d66846dc667cb4bad4a9a8a615d42c542a5fc930de9aa177e8ab"
+          "sha256": "7ae3a03319e36c13ea2bf2df7fd850808891499959d58ed7bc03d15128724795"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "460fcd0364a3d66846dc667cb4bad4a9a8a615d42c542a5fc930de9aa177e8ab"
+          "sha256": "7ae3a03319e36c13ea2bf2df7fd850808891499959d58ed7bc03d15128724795"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "460fcd0364a3d66846dc667cb4bad4a9a8a615d42c542a5fc930de9aa177e8ab"
+          "sha256": "7ae3a03319e36c13ea2bf2df7fd850808891499959d58ed7bc03d15128724795"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "460fcd0364a3d66846dc667cb4bad4a9a8a615d42c542a5fc930de9aa177e8ab"
+          "sha256": "7ae3a03319e36c13ea2bf2df7fd850808891499959d58ed7bc03d15128724795"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "460fcd0364a3d66846dc667cb4bad4a9a8a615d42c542a5fc930de9aa177e8ab"
+          "sha256": "7ae3a03319e36c13ea2bf2df7fd850808891499959d58ed7bc03d15128724795"
         }
       }
     },
@@ -354,7 +354,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "46f3023a6fe1986d073e568042ddabe81753fc7f2b882007cc5fb7860167989d"
+          "sha256": "e0bb840f94d6e882d63e6a7fb8001a9c9708387cda6eae180402ad35e827b14e"
         }
       }
     },
@@ -365,7 +365,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "46f3023a6fe1986d073e568042ddabe81753fc7f2b882007cc5fb7860167989d"
+          "sha256": "e0bb840f94d6e882d63e6a7fb8001a9c9708387cda6eae180402ad35e827b14e"
         }
       }
     },
@@ -376,7 +376,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "073ec44e98bd6ddaf00e15e158d1a11a3701671f942a28b88d7aa7e125006e1a"
+          "sha256": "7044442b4e82e0414cb9563943814b45deee6a59602b513b3deb09bb320bcb73"
         }
       }
     },
@@ -667,7 +667,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "c91dd5119c52514ba755fc5d634528175cbd708914dba0cc24370aa6dd075553"
+          "sha256": "1407db186f30ff3239fb3cc90a4b70dedefefaa23e6b21d05823e2c70b28a60b"
         }
       }
     },
