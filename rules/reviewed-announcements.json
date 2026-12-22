@@ -206,6 +206,22 @@
       "kind": "new",
       "text": "Updated 2 Dec 2026: Goat Guard on funded 1-Step, 2-Step GOAT and 2-Step Premium accounts uses a 1% combined floating-loss trigger for accounts purchased on or after this date; earlier cohorts keep the 2% trigger. New-cohort trigger consequences are successive profit-share reductions (60%, 40%, 20%), then account breach; earlier cohorts get one reduction (to 50%), then breach. Excludes Instant Funding, GOAT Blitz, Pay Later and 2-Step GOAT 1% Floating, which retain their separate stated rules.",
       "source": "https://help.goatfundedtrader.com/en/articles/10742107-what-is-goat-guard"
+    },
+    {
+      "firm": "FTMO",
+      "kind": "new",
+      "text": "Announced 17 Dec 2026: FTMO CFD holiday session changes run 24 Dec 2026–4 Jan 2027; times are MetaTrader GMT+2 and listed symbols may close early, remain closed, or open late on specified dates. Model: CFD; phase and purchase-cohort distinctions are not stated in the source.",
+      "source": "https://ftmo.com/en/blog/trading-updates/trading-update-17-dec-2026/",
+      "modelIds": [
+        "ftmo.one",
+        "ftmo.two"
+      ]
+    },
+    {
+      "firm": "FTMO",
+      "kind": "new",
+      "text": "Announced 17 Dec 2026: FTMO Futures sessions halt at 12:50 ET on 24 Dec and reopen 18:00 ET on 28 Dec; on 31 Dec they halt 16:10 ET and reopen 18:00 ET on 3 Jan 2027. Open positions are liquidated before each halt. Applies to the Futures session schedule; phase and purchase-cohort distinctions are not stated.",
+      "source": "https://ftmo.com/en/futures/blog/trading-updates/futures-trading-update-17-dec-2026/"
     }
   ]
 }
