@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T13:58:09.010243+00:00",
+  "checkedAt": "2026-12-23T18:29:47.664688+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "3623dd84125636415a35c9569fccf0f06fb5d77f906360248dc044c24eef2d81"
+          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "3623dd84125636415a35c9569fccf0f06fb5d77f906360248dc044c24eef2d81"
+          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "3623dd84125636415a35c9569fccf0f06fb5d77f906360248dc044c24eef2d81"
+          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
         }
       }
     },
@@ -78,29 +78,33 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "86214efa6a6c1c43eb0ada0add80736aa2a79096c3578fc072246f113c1f16ec"
+          "sha256": "82c68ba94b5914c52d64dc2586caaee1febefb1b9576252526b707d9185aab4a"
         }
       }
     },
     {
       "id": "maven-trading-0",
       "kind": "offers",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/": {
-          "status": "fetched",
-          "sha256": "966b23cfc5bdabf2622deffb06bc57737a6ba68cc18063dde2d14bf50eafa913"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
     {
       "id": "maven-trading-1",
       "kind": "offers",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/": {
-          "status": "fetched",
-          "sha256": "966b23cfc5bdabf2622deffb06bc57737a6ba68cc18063dde2d14bf50eafa913"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
@@ -479,63 +483,77 @@
     {
       "id": "maven.instant",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/faqs": {
-          "status": "fetched",
-          "sha256": "ba9dc606ec6922ebf7014dbe321f5d764b4a35938b6ae80856cb7955871c0977"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         },
         "https://maventrading.com/terms-and-conditions": {
-          "status": "fetched",
-          "sha256": "7e042b6a5090c9b1c546ab5ee943e9cc94861026c04309637a0d520d6a7647b2"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         },
         "https://maventrading.com/pricing": {
-          "status": "fetched",
-          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
     {
       "id": "maven.one",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/pricing": {
-          "status": "fetched",
-          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
     {
       "id": "maven.two",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/pricing": {
-          "status": "fetched",
-          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
     {
       "id": "maven.three",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/pricing": {
-          "status": "fetched",
-          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
     {
       "id": "maven.omo",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://maventrading.com/pricing": {
-          "status": "fetched",
-          "sha256": "7a376902cfd383afd938ed430914bb5c40be26e78d4ba40bbba5a2cace16ddca"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 429,
+          "reason": "rate_limited"
         }
       }
     },
@@ -667,7 +685,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "d63b37f6f21f85241c542a7f10fe6a97636119e35eaccc436c7ce42269ae133c"
+          "sha256": "bcc935bbc0d649a9768406208493c388ddce683daa06ef9e8207c91d707f1d99"
         }
       }
     },
