@@ -222,6 +222,12 @@
       "kind": "new",
       "text": "Announced 17 Dec 2026: FTMO Futures sessions halt at 12:50 ET on 24 Dec and reopen 18:00 ET on 28 Dec; on 31 Dec they halt 16:10 ET and reopen 18:00 ET on 3 Jan 2027. Open positions are liquidated before each halt. Applies to the Futures session schedule; phase and purchase-cohort distinctions are not stated.",
       "source": "https://ftmo.com/en/futures/blog/trading-updates/futures-trading-update-17-dec-2026/"
+    },
+    {
+      "firm": "FTMO",
+      "kind": "new",
+      "text": "Announced 22 Dec 2026; effective 22 Dec at 04:00 ET: FTMO Futures Sim-Funded accounts purchased on or after the cutoff use a Best Day consistency rule instead of qualifying-day payout requirements: maximum Best Day share is 40% on Growth and 50% on Pro, measured since the last payout or account start. Evaluations bought before the cutoff and existing Sim-Funded accounts (including successors) retain prior rules; Live Funded accounts are unaffected.",
+      "source": "https://ftmo.com/en/futures/blog/trading-updates/futures-trading-update-22-dec-2026/"
     }
   ]
 }
