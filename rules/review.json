@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T23:15:01.318719+00:00",
+  "checkedAt": "2026-12-23T06:11:01.172757+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "ddcadb073075db33a23ed7b59b1f67dde9a902c27311d6f80843e9e6cf88f76b"
+          "sha256": "5f44fea2599afb433d6ca50cc683930ba2d5dca3190c465143b6a4f1ac042706"
         }
       }
     },
@@ -124,7 +124,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "e1d08c7e29e3167b7506f02f9522cbb4cf54bb1909584596c6335e111340e886"
+          "sha256": "9bd587eb3973b7aee95f9aafc92250b255f26f9940ba651f5137c2e752d1c602"
         }
       }
     },
@@ -135,7 +135,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "e1d08c7e29e3167b7506f02f9522cbb4cf54bb1909584596c6335e111340e886"
+          "sha256": "9bd587eb3973b7aee95f9aafc92250b255f26f9940ba651f5137c2e752d1c602"
         }
       }
     },
@@ -146,7 +146,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "e1d08c7e29e3167b7506f02f9522cbb4cf54bb1909584596c6335e111340e886"
+          "sha256": "9bd587eb3973b7aee95f9aafc92250b255f26f9940ba651f5137c2e752d1c602"
         }
       }
     },
@@ -157,7 +157,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "e1d08c7e29e3167b7506f02f9522cbb4cf54bb1909584596c6335e111340e886"
+          "sha256": "9bd587eb3973b7aee95f9aafc92250b255f26f9940ba651f5137c2e752d1c602"
         }
       }
     },
@@ -168,7 +168,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "e1d08c7e29e3167b7506f02f9522cbb4cf54bb1909584596c6335e111340e886"
+          "sha256": "9bd587eb3973b7aee95f9aafc92250b255f26f9940ba651f5137c2e752d1c602"
         }
       }
     },
@@ -343,7 +343,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "2417078718544d4d954cb33b6e367f84e50c26cf3a0730995c47181aa8b91343"
+          "sha256": "637e421f7ee5744931b2ff6ab65035dbcc079b62b463ad55c1d73de986259a9e"
         }
       }
     },
@@ -579,7 +579,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
           "status": "fetched",
-          "sha256": "2417078718544d4d954cb33b6e367f84e50c26cf3a0730995c47181aa8b91343"
+          "sha256": "637e421f7ee5744931b2ff6ab65035dbcc079b62b463ad55c1d73de986259a9e"
         }
       }
     },
