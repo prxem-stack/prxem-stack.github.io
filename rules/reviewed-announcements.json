@@ -246,6 +246,18 @@
       "kind": "new",
       "text": "Effective 7 Dec 2026: 2-Step Pro Master Account, On Demand reward-cycle cohort. For accounts whose On Demand cycle was set after 7 Dec 2026 (the governing cohort is cycle-setup date, not challenge purchase date), the 1% trade-idea Striking System changed to three strikes: first warning halves reward split, second reduces it to 20%, third breaches the account. Cycles set before 7 Dec retain the four-step schedule (first warning only, then half split, 20%, breach). This applies to Master phase On Demand accounts; evaluation and other reward cycles are not described as affected.",
       "source": "https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro"
+    },
+    {
+      "firm": "GOAT Funded Trader",
+      "kind": "new",
+      "text": "Official model page updated 18 Dec 2026: 2 Step Promo 100k, Funded stage. Accounts purchased on or after 5 Nov 2026 have the maximum payout set to $2,000 but may leave the remainder in-account for later payouts; after the first payout, the max-loss floor moves from $92,000 to the initial $100,000. Purchases before 5 Nov must request full profit, excess above $2,000 is deducted, and their floor stays $92,000.",
+      "source": "https://help.goatfundedtrader.com/en/articles/17593946-2-step-promo-100k"
+    },
+    {
+      "firm": "GOAT Funded Trader",
+      "kind": "new",
+      "text": "Official model page updated 18 Dec 2026; effective 2 Dec 2026: 2 Step Promo 100k, Funded stage, purchase cohort on/after 2 Dec uses the 1% combined floating-loss trigger with split reductions to 60%, 40%, then 20%, followed by breach on the fourth trigger. Earlier purchases retain the 2% trigger, first reduction to 50%, then breach on the second trigger. Evaluation steps are excluded.",
+      "source": "https://help.goatfundedtrader.com/en/articles/17593946-2-step-promo-100k"
     }
   ]
 }
