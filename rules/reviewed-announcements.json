@@ -120,7 +120,7 @@
     {
       "firm": "GOAT Funded Trader",
       "kind": "new",
-      "text": "Updated 10 Nov 2026: GOAT high-impact news trades opened or closed within 5 minutes before/after a red-folder release are capped per trade at 3% of initial balance for accounts purchased on/after 10 Nov; earlier cohorts keep 1%. Applies in Challenge and funded stages; funded accounts and resets retain the challenge’s original purchase cohort. Excess profit is removed, not an account breach.",
+      "text": "Effective 24 Nov 2026: GOAT high-impact news profit cap applies per release, not per trade, across Challenge and funded stages. Trades opened or closed within 5 minutes either side count together; assess once all linked trades close. Purchases from 10 Nov retain a 3% initial-balance cap; earlier purchases retain 1%, including resets and successor funded accounts. Applies to payouts still under review on 24 Nov; decided payouts stay unchanged. Only excess profit is removed, not an account breach.",
       "source": "https://help.goatfundedtrader.com/en/articles/10742084-is-news-trading-allowed"
     },
     {
