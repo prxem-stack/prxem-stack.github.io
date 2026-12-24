@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T23:09:51.616976+00:00",
+  "checkedAt": "2026-12-24T06:17:52.245198+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
+          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
+          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "28c5b6574fd0682ad43e99aa150966463f55a52fc2cc924a393642b1555b7bf6"
+          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
         }
       }
     },
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "56eeeb6cfb2cbf8469ef0c6360674f1ed150be7dc6ca3319bc4077e05ea38e6f"
+          "sha256": "bf0d35add2de840fcc07b416459b78e471cb3c084dc9cc732b500690bb7dadad"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "56eeeb6cfb2cbf8469ef0c6360674f1ed150be7dc6ca3319bc4077e05ea38e6f"
+          "sha256": "bf0d35add2de840fcc07b416459b78e471cb3c084dc9cc732b500690bb7dadad"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "56eeeb6cfb2cbf8469ef0c6360674f1ed150be7dc6ca3319bc4077e05ea38e6f"
+          "sha256": "bf0d35add2de840fcc07b416459b78e471cb3c084dc9cc732b500690bb7dadad"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "56eeeb6cfb2cbf8469ef0c6360674f1ed150be7dc6ca3319bc4077e05ea38e6f"
+          "sha256": "bf0d35add2de840fcc07b416459b78e471cb3c084dc9cc732b500690bb7dadad"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "56eeeb6cfb2cbf8469ef0c6360674f1ed150be7dc6ca3319bc4077e05ea38e6f"
+          "sha256": "bf0d35add2de840fcc07b416459b78e471cb3c084dc9cc732b500690bb7dadad"
         }
       }
     },
