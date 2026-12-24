@@ -258,6 +258,12 @@
       "kind": "new",
       "text": "Official model page updated 18 Dec 2026; effective 2 Dec 2026: 2 Step Promo 100k, Funded stage, purchase cohort on/after 2 Dec uses the 1% combined floating-loss trigger with split reductions to 60%, 40%, then 20%, followed by breach on the fourth trigger. Earlier purchases retain the 2% trigger, first reduction to 50%, then breach on the second trigger. Evaluation steps are excluded.",
       "source": "https://help.goatfundedtrader.com/en/articles/17593946-2-step-promo-100k"
+    },
+    {
+      "firm": "FTMO",
+      "kind": "new",
+      "text": "Announced 23 Dec 2026: CFD holiday session schedule updated for 24 Dec–4 Jan (MetaTrader GMT+2). Applies to listed CFD symbols; no phase or purchase cohort distinction stated. For example, UK100 closes at 14:50 on 24 and 31 Dec and opens at 03:05 on 29 Dec and 4 Jan; GER40 is closed 24 and 31 Dec. Consult the official symbol table for other sessions. This is a schedule update, not a new account risk rule.",
+      "source": "https://ftmo.com/en/blog/trading-updates/trading-update-23-dec-2026/"
     }
   ]
 }
