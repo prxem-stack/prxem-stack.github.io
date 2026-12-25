@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T23:02:34.868110+00:00",
+  "checkedAt": "2026-12-25T03:56:17.405944+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "4b1448432aafdc2b36436357a2ab13a54e6c12c6e34cf318346ee3cd18d24216"
+          "sha256": "92d8a84d2571fefb976f6f4bf5434cd269bc6509a3b1d6af8a4ef48c93617650"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "4b1448432aafdc2b36436357a2ab13a54e6c12c6e34cf318346ee3cd18d24216"
+          "sha256": "92d8a84d2571fefb976f6f4bf5434cd269bc6509a3b1d6af8a4ef48c93617650"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "4b1448432aafdc2b36436357a2ab13a54e6c12c6e34cf318346ee3cd18d24216"
+          "sha256": "92d8a84d2571fefb976f6f4bf5434cd269bc6509a3b1d6af8a4ef48c93617650"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "4b1448432aafdc2b36436357a2ab13a54e6c12c6e34cf318346ee3cd18d24216"
+          "sha256": "92d8a84d2571fefb976f6f4bf5434cd269bc6509a3b1d6af8a4ef48c93617650"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "4b1448432aafdc2b36436357a2ab13a54e6c12c6e34cf318346ee3cd18d24216"
+          "sha256": "92d8a84d2571fefb976f6f4bf5434cd269bc6509a3b1d6af8a4ef48c93617650"
         }
       }
     },
@@ -399,7 +399,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "eed53af5f7e4a1a76578ff934438c89234a55eb4e3fb82b3ee8d40bae3910995"
+          "sha256": "023651e407e5316d6ce3ba5f68d587b261a74818541228e6fe4cc6f84e8b7bc4"
         }
       }
     },
