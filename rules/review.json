@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T06:06:33.928215+00:00",
+  "checkedAt": "2026-12-26T13:21:14.938128+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "53b947f39e03c70097b9a52b120290a47473fbf43f396ee0ebf5310b24158023"
+          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "53b947f39e03c70097b9a52b120290a47473fbf43f396ee0ebf5310b24158023"
+          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "53b947f39e03c70097b9a52b120290a47473fbf43f396ee0ebf5310b24158023"
+          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "53b947f39e03c70097b9a52b120290a47473fbf43f396ee0ebf5310b24158023"
+          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "53b947f39e03c70097b9a52b120290a47473fbf43f396ee0ebf5310b24158023"
+          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
         }
       }
     },
