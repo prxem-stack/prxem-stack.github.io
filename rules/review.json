@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T21:58:33.871504+00:00",
+  "checkedAt": "2026-12-27T05:55:54.136598+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
+          "sha256": "37b66d4bf6b1ff6ad983cfa2365b7cd423c71899dd9d77acbfc9dd71a5c36367"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
+          "sha256": "37b66d4bf6b1ff6ad983cfa2365b7cd423c71899dd9d77acbfc9dd71a5c36367"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "cc112a29c9c9c7896d69e1d07a18adb6d22b2339bcc80823ceeeebaad6f1c91e"
+          "sha256": "37b66d4bf6b1ff6ad983cfa2365b7cd423c71899dd9d77acbfc9dd71a5c36367"
         }
       }
     },
