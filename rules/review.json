@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T05:55:54.136598+00:00",
+  "checkedAt": "2026-12-27T13:31:02.180370+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -33,8 +33,8 @@
         "https://help.fundednext.com/en/articles/17277162-what-is-the-fundednext-stellar-october-starter-offer": {
           "status": "unavailable",
           "error": "HTTPError",
-          "httpStatus": 404,
-          "reason": "not_found"
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
@@ -298,56 +298,70 @@
     {
       "id": "fundednext.stellar2",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
-          "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
-          "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
     {
       "id": "fundednext.lite",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
-          "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
-          "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
     {
       "id": "fundednext.stellar1",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
-          "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
-          "status": "fetched",
-          "sha256": "43d5179a6206c817ea1633a685128e3d6222cf0f3657e5238c8fc42c261e29f8"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
     {
       "id": "fundednext.instant",
       "kind": "rules",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
-          "status": "fetched",
-          "sha256": "637e421f7ee5744931b2ff6ab65035dbcc079b62b463ad55c1d73de986259a9e"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
@@ -358,7 +372,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "e0bb840f94d6e882d63e6a7fb8001a9c9708387cda6eae180402ad35e827b14e"
+          "sha256": "7ad43eb5b2ee5aaf8b632b955d3e15e022b15e477d671cc926a70d1357e6e2aa"
         }
       }
     },
@@ -369,7 +383,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "e0bb840f94d6e882d63e6a7fb8001a9c9708387cda6eae180402ad35e827b14e"
+          "sha256": "7ad43eb5b2ee5aaf8b632b955d3e15e022b15e477d671cc926a70d1357e6e2aa"
         }
       }
     },
@@ -380,7 +394,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "7044442b4e82e0414cb9563943814b45deee6a59602b513b3deb09bb320bcb73"
+          "sha256": "083da6a99012760111f7a5a0720d1ab3649638f93fff64c37f4bb365e611def2"
         }
       }
     },
@@ -560,22 +574,26 @@
     {
       "id": "fundednext.stellar1",
       "kind": "changeReviews",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account": {
-          "status": "fetched",
-          "sha256": "7f2923e95a3a6518cc10b7cab56f5e42f86bf3f0fa09f169d7b87a1fa91b9e3f"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
     {
       "id": "fundednext.stellar2",
       "kind": "changeReviews",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge": {
-          "status": "fetched",
-          "sha256": "507ca237651de2a8794ed7402a32e401ef7f07c82296e23159f9264883a7e52c"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
@@ -593,22 +611,26 @@
     {
       "id": "fundednext.instant",
       "kind": "changeReviews",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
-          "status": "fetched",
-          "sha256": "637e421f7ee5744931b2ff6ab65035dbcc079b62b463ad55c1d73de986259a9e"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
     {
       "id": "fundednext.lite",
       "kind": "changeReviews",
-      "status": "review_pending",
+      "status": "unavailable",
       "evidence": {
         "https://help.fundednext.com/en/articles/17253939-stellar-lite-account": {
-          "status": "fetched",
-          "sha256": "b3313c8cd70807b5ebb943173e394726ee09d7088d87fbe554d20a3d3d433d73"
+          "status": "unavailable",
+          "error": "HTTPError",
+          "httpStatus": 403,
+          "reason": "access_denied"
         }
       }
     },
@@ -685,7 +707,7 @@
       "evidence": {
         "https://ftmo.com/en/blog/introducing-the-1-step-ftmo-challenge/": {
           "status": "fetched",
-          "sha256": "b99362e144b61d27c163976adb7054c3c6d314159d40007dc7a7d284ec57a120"
+          "sha256": "336ebc78baae990628be44cd6c50b51a2445218cb4f19f69b8e6a6f56be73ea2"
         }
       }
     },
