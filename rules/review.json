@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T06:51:36.858322+00:00",
+  "checkedAt": "2026-12-28T22:37:07.921291+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -21,7 +21,7 @@
       "evidence": {
         "https://ftmo.com/en/": {
           "status": "fetched",
-          "sha256": "10e496e2ea3bcd83e1e650c5159696eee64809e2e11551725b5f0442bd613189"
+          "sha256": "383f4da23f88daa16ec4d5e0555f46a3e73692cfa79374e6cf88c77e1dd9bf3f"
         }
       }
     },
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "a3c4b3f338482001efa12476d335be4d6ee6631179f9e3cb0dd4250d91ca4888"
+          "sha256": "f4128a94effdeafc8e69767e9ca458d2c586848c0137a6cfe9b866d581f2ff00"
         }
       }
     },
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
+          "sha256": "f4a47730f48702c65ecdd4c80c238037b36cadb323ab8a167abf19dae3ec51db"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
+          "sha256": "f4a47730f48702c65ecdd4c80c238037b36cadb323ab8a167abf19dae3ec51db"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
+          "sha256": "f4a47730f48702c65ecdd4c80c238037b36cadb323ab8a167abf19dae3ec51db"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
+          "sha256": "f4a47730f48702c65ecdd4c80c238037b36cadb323ab8a167abf19dae3ec51db"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
+          "sha256": "f4a47730f48702c65ecdd4c80c238037b36cadb323ab8a167abf19dae3ec51db"
         }
       }
     },
@@ -302,7 +302,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -317,7 +317,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -332,7 +332,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "7cf30d50d2bc3eee4a7a28f179c6ac3476dc0f66dc8dfc0ae16ad03c28cfca81"
+          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -380,7 +380,7 @@
       "evidence": {
         "https://the5ers.com/faqs/how-does-the-hyper-growth-scaling-plan-work/": {
           "status": "fetched",
-          "sha256": "c50bf33c0f511890562a733b95704bf5cd6b8f2dbd97e2973408db4735293657"
+          "sha256": "4fac8b89f3efa9782e1d8bcf55f4ad5a27af1b226c95e6b9427e3f4a1e09fb48"
         }
       }
     },
@@ -410,7 +410,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -421,7 +421,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -432,7 +432,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -443,7 +443,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -454,7 +454,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -465,7 +465,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/posts/bi-weekly-vs-on-demand-performance-fees-at-alpha-capital-2026": {
           "status": "fetched",
-          "sha256": "c046acaabe1bc47d7fe3f4a1504383f21a5a53028dea1ef8e47d137fdb979a36"
+          "sha256": "409c32e37447bcbe126129dfadd3e038bf725aa8924e9c964a1d53a4404555b9"
         }
       }
     },
@@ -564,7 +564,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account": {
           "status": "fetched",
-          "sha256": "7f2923e95a3a6518cc10b7cab56f5e42f86bf3f0fa09f169d7b87a1fa91b9e3f"
+          "sha256": "382e44f20e3ae18a3259e24438c0402a1a36f0eb13759ef829cbc94745e8d814"
         }
       }
     },
@@ -575,7 +575,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge": {
           "status": "fetched",
-          "sha256": "507ca237651de2a8794ed7402a32e401ef7f07c82296e23159f9264883a7e52c"
+          "sha256": "57eda9dd7fbfa8ff151d5370c34be0afde2be71a507f02792bacabdea49b012b"
         }
       }
     },
@@ -608,7 +608,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253939-stellar-lite-account": {
           "status": "fetched",
-          "sha256": "b3313c8cd70807b5ebb943173e394726ee09d7088d87fbe554d20a3d3d433d73"
+          "sha256": "7f108c5aaefd693d7ca35ed87af77423c113069452b64d003df33c823325b503"
         }
       }
     },
