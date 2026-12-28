@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:24:48.535573+00:00",
+  "checkedAt": "2026-12-28T06:51:36.858322+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
+          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
+          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
+          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
+          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "206d8ae73fcdc9464e5a159ddb353c6841893effe57d65690d1ee22be2619801"
+          "sha256": "b69761f983c9b0a4aa8188ed401fdbd5bd17e2e7bf20213f87955c0eb895d235"
         }
       }
     },
@@ -395,7 +395,7 @@
         },
         "https://help.e8markets.com/en/articles/15274219-e8-pro": {
           "status": "fetched",
-          "sha256": "cef02cfc4d7f2396ecc21c485126462af4f58238265c9114428fa844ffbeeb4b"
+          "sha256": "4e68f33574f794857a878d440c3758a6b23b82fe54a38f095ef098797b765575"
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
