@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T07:18:41.915997+00:00",
+  "checkedAt": "2026-12-29T20:05:02.092687+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f18ba0b0432c12f542f01b4c76818dfc011ddbaa4c7934325a280973ed80daa2"
+          "sha256": "579696fd25b8b4c791322ecd3c74a45e7bccaeac6726e3afeaeb64a9fba90ae8"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f18ba0b0432c12f542f01b4c76818dfc011ddbaa4c7934325a280973ed80daa2"
+          "sha256": "579696fd25b8b4c791322ecd3c74a45e7bccaeac6726e3afeaeb64a9fba90ae8"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f18ba0b0432c12f542f01b4c76818dfc011ddbaa4c7934325a280973ed80daa2"
+          "sha256": "579696fd25b8b4c791322ecd3c74a45e7bccaeac6726e3afeaeb64a9fba90ae8"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f18ba0b0432c12f542f01b4c76818dfc011ddbaa4c7934325a280973ed80daa2"
+          "sha256": "579696fd25b8b4c791322ecd3c74a45e7bccaeac6726e3afeaeb64a9fba90ae8"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "f18ba0b0432c12f542f01b4c76818dfc011ddbaa4c7934325a280973ed80daa2"
+          "sha256": "579696fd25b8b4c791322ecd3c74a45e7bccaeac6726e3afeaeb64a9fba90ae8"
         }
       }
     },
@@ -302,7 +302,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
+          "sha256": "ca120c9905691c2f381de12c551059c9005549c279706b39dee5a364f28c79d1"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -317,7 +317,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
+          "sha256": "ca120c9905691c2f381de12c551059c9005549c279706b39dee5a364f28c79d1"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -332,7 +332,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward": {
           "status": "fetched",
-          "sha256": "c4719b935da4f14c92d86ebed4207cae9ca9a2beb832652efe81d2dba6cd06c2"
+          "sha256": "ca120c9905691c2f381de12c551059c9005549c279706b39dee5a364f28c79d1"
         },
         "https://fundednext.com/blog/fundednext-stellar-on-demand-rewards": {
           "status": "fetched",
@@ -358,7 +358,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "2632c9179bf2458d7fe1ea295c47d3bbca3a05f1cab67521f38f7afc5e1cef86"
+          "sha256": "42fa705fcb611c5d86b359786ce4c9660f63a2a6e01ab938c1cba7c9d0942a00"
         }
       }
     },
@@ -369,7 +369,7 @@
       "evidence": {
         "https://www.the5ers.com/high-stakes/": {
           "status": "fetched",
-          "sha256": "2632c9179bf2458d7fe1ea295c47d3bbca3a05f1cab67521f38f7afc5e1cef86"
+          "sha256": "42fa705fcb611c5d86b359786ce4c9660f63a2a6e01ab938c1cba7c9d0942a00"
         }
       }
     },
@@ -476,7 +476,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/13574117-instant-funding-goat-model": {
           "status": "fetched",
-          "sha256": "1d732f5cea05960f1fccb2dbf430028f4d2264c5bf2e8c41bcd7bae1694b1436"
+          "sha256": "7a8a51d2f72171862446dee0362aa7c71d87f2c5a587370f891d715100c57c67"
         }
       }
     },
@@ -575,7 +575,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge": {
           "status": "fetched",
-          "sha256": "57eda9dd7fbfa8ff151d5370c34be0afde2be71a507f02792bacabdea49b012b"
+          "sha256": "2f0f7a67b9423de7a58e17f31b09fd841cc3ba57eb50cccc29c0a26e3ce596a0"
         }
       }
     },
@@ -608,7 +608,7 @@
       "evidence": {
         "https://help.fundednext.com/en/articles/17253939-stellar-lite-account": {
           "status": "fetched",
-          "sha256": "7f108c5aaefd693d7ca35ed87af77423c113069452b64d003df33c823325b503"
+          "sha256": "7d556980a646f3291eee9f85ce8fa345b7be44629d308b4e1c13108636e94f87"
         }
       }
     },
