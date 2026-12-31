@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T06:40:20.907128+00:00",
+  "checkedAt": "2026-12-31T19:57:03.504356+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -21,7 +21,7 @@
       "evidence": {
         "https://ftmo.com/en/": {
           "status": "fetched",
-          "sha256": "383f4da23f88daa16ec4d5e0555f46a3e73692cfa79374e6cf88c77e1dd9bf3f"
+          "sha256": "73fb5a6eb57bbd5e5236ad5ab679275556b1e40be355b15678a2f31240990695"
         }
       }
     },
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "a393c4e3216a34c0024ae825159fc1f34c757c22c37fd3355de1ea6fb6b8bec2"
+          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "a393c4e3216a34c0024ae825159fc1f34c757c22c37fd3355de1ea6fb6b8bec2"
+          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "a393c4e3216a34c0024ae825159fc1f34c757c22c37fd3355de1ea6fb6b8bec2"
+          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "a393c4e3216a34c0024ae825159fc1f34c757c22c37fd3355de1ea6fb6b8bec2"
+          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "a393c4e3216a34c0024ae825159fc1f34c757c22c37fd3355de1ea6fb6b8bec2"
+          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
         }
       }
     },
