@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T19:57:03.504356+00:00",
+  "checkedAt": "2027-01-01T07:08:10.148824+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8a18859daf0fa6a4b17515f9135b25aea9a96eb29ae676a411e163451e3b22c3"
+          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8a18859daf0fa6a4b17515f9135b25aea9a96eb29ae676a411e163451e3b22c3"
+          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8a18859daf0fa6a4b17515f9135b25aea9a96eb29ae676a411e163451e3b22c3"
+          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
         }
       }
     },
@@ -78,7 +78,7 @@
       "evidence": {
         "https://www.goatfundedtrader.com/blog/prop-firm-deals-and-discount-codes": {
           "status": "fetched",
-          "sha256": "f4128a94effdeafc8e69767e9ca458d2c586848c0137a6cfe9b866d581f2ff00"
+          "sha256": "ed4d46c5287e6a70faf48003f6fe62c3075439a3504ef8cef2ccc287356c8274"
         }
       }
     },
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
+          "sha256": "4e7e058875b93ec9201b99b40a7243524848066050c2146aeb69657ee29e4a3e"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
+          "sha256": "4e7e058875b93ec9201b99b40a7243524848066050c2146aeb69657ee29e4a3e"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
+          "sha256": "4e7e058875b93ec9201b99b40a7243524848066050c2146aeb69657ee29e4a3e"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
+          "sha256": "4e7e058875b93ec9201b99b40a7243524848066050c2146aeb69657ee29e4a3e"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "fb81603b4b0436af7580584fd241638b8117e70525911edf407a34fbfcd7e3eb"
+          "sha256": "4e7e058875b93ec9201b99b40a7243524848066050c2146aeb69657ee29e4a3e"
         }
       }
     },
@@ -399,7 +399,7 @@
         },
         "https://help.e8markets.com/en/articles/15272556-everything-about-payouts-when-how-how-fast": {
           "status": "fetched",
-          "sha256": "023651e407e5316d6ce3ba5f68d587b261a74818541228e6fe4cc6f84e8b7bc4"
+          "sha256": "e30d8516ac3291c873dff01e8e3e8c7070d865d479c0567303594d0fa1a2102c"
         }
       }
     },
@@ -586,7 +586,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "80bad430b6f38d65fc39b6bd4026c3be5c5dcaac1e65cad651fb1067d48bcfaa"
+          "sha256": "d1a9ba76f42f1a07f50ad143e793bccc36be31543ff34614e524ad88765a056a"
         }
       }
     },
