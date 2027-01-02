@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T19:57:47.187848+00:00",
+  "checkedAt": "2027-01-02T06:39:10.164905+00:00",
   "items": [
     {
       "id": "fundingpips-0",
@@ -45,7 +45,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
+          "sha256": "b12e385c205d6cbd179f48e7f82974468f34353ab7c7c911ea52f4f65d6f1479"
         }
       }
     },
@@ -56,7 +56,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
+          "sha256": "b12e385c205d6cbd179f48e7f82974468f34353ab7c7c911ea52f4f65d6f1479"
         }
       }
     },
@@ -67,7 +67,7 @@
       "evidence": {
         "https://alphacapitalgroup.uk/alpha-capital-discount-codes": {
           "status": "fetched",
-          "sha256": "8fd0122c7d0f54ea97e039bac9206b86a4d094329da58cefbc389c2b82e54d4d"
+          "sha256": "b12e385c205d6cbd179f48e7f82974468f34353ab7c7c911ea52f4f65d6f1479"
         }
       }
     },
@@ -128,7 +128,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "957ed74e213b5b92cbb0a0ae1811ff307b997b97c426a3d820ff640f58db6172"
+          "sha256": "1606903be367ddc316d7f49f8ee9a4fb5b155fe9905a069d922fbcd0f0a5d5f9"
         }
       }
     },
@@ -139,7 +139,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "957ed74e213b5b92cbb0a0ae1811ff307b997b97c426a3d820ff640f58db6172"
+          "sha256": "1606903be367ddc316d7f49f8ee9a4fb5b155fe9905a069d922fbcd0f0a5d5f9"
         }
       }
     },
@@ -150,7 +150,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "957ed74e213b5b92cbb0a0ae1811ff307b997b97c426a3d820ff640f58db6172"
+          "sha256": "1606903be367ddc316d7f49f8ee9a4fb5b155fe9905a069d922fbcd0f0a5d5f9"
         }
       }
     },
@@ -161,7 +161,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "957ed74e213b5b92cbb0a0ae1811ff307b997b97c426a3d820ff640f58db6172"
+          "sha256": "1606903be367ddc316d7f49f8ee9a4fb5b155fe9905a069d922fbcd0f0a5d5f9"
         }
       }
     },
@@ -172,7 +172,7 @@
       "evidence": {
         "https://e8markets.com/e8-markets-discount-code": {
           "status": "fetched",
-          "sha256": "957ed74e213b5b92cbb0a0ae1811ff307b997b97c426a3d820ff640f58db6172"
+          "sha256": "1606903be367ddc316d7f49f8ee9a4fb5b155fe9905a069d922fbcd0f0a5d5f9"
         }
       }
     },
@@ -586,7 +586,7 @@
       "evidence": {
         "https://help.goatfundedtrader.com/en/articles/10742118-what-are-prohibited-trading-practices": {
           "status": "fetched",
-          "sha256": "d1a9ba76f42f1a07f50ad143e793bccc36be31543ff34614e524ad88765a056a"
+          "sha256": "80bad430b6f38d65fc39b6bd4026c3be5c5dcaac1e65cad651fb1067d48bcfaa"
         }
       }
     },
